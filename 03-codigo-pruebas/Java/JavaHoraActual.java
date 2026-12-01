@@ -4,7 +4,7 @@ import java.time.format.DateTimeFormatter;
 
 public class JavaHoraActual {
     public static void main(String[] args) {
-        String fechaActual = " 2026-11-20 ";
+        String fechaActual = " 2026-11-24 ";
         System.out.println("fechaActual" + fechaActual);
         LocalDate fechaParaConvertir = LocalDate.now();
         DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd-MM-yyyy");

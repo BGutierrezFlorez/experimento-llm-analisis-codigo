@@ -1,0 +1,4 @@
+C:\Users\BRATCI~1\AppData\Local\Temp\JAVA-001-QW-NEW-02-01-Nqmx70\original\JavaHoraActual.java:11: warning: [static] static method should be qualified by type name, String, instead of by an expression
+        String formateString = fechaActual.format(String.valueOf(formatter));
+                                          ^
+1 warning

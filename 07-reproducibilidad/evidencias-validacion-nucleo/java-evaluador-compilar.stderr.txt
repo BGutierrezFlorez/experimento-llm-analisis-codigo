@@ -1,0 +1,4 @@
+JavaHoraActualEvaluadorOllama.java:4: error: error while writing JavaHoraActualEvaluadorOllama: C:\Users\BRATCINEY\AppData\Local\Temp\nucleo-qw-qa-08vp0d2k\trabajo-java\evaluador\JavaHoraActualEvaluadorOllama.class
+public class JavaHoraActualEvaluadorOllama {
+       ^
+1 error

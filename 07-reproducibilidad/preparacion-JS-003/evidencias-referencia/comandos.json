@@ -1,0 +1,49 @@
+{
+  "cwd": "D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo",
+  "inputs": [
+    {
+      "file": "03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js",
+      "sha256": "08bf6e42759ee2971290714e5b2615ee5660ae7c1466286c054d6c1af6c30478"
+    },
+    {
+      "file": "07-reproducibilidad/JS-003.test.cjs",
+      "sha256": "4c600b4d402755238163ffc46016d1fc974a352a384d85d2fe44a0d19b9dd44e"
+    },
+    {
+      "file": "07-reproducibilidad/preparacion-JS-003/plan-evaluacion.md",
+      "sha256": "6f5d2349dd17efbbfe178ba03cd943ef4e87f342b85857d1f717b94b45210a77"
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "version.stdout.txt",
+      "stderr": "version.stderr.txt"
+    },
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--check",
+        "03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js"
+      ],
+      "exit": 0,
+      "stdout": "sintaxis.stdout.txt",
+      "stderr": "sintaxis.stderr.txt"
+    },
+    {
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--test",
+        "--test-reporter=tap",
+        "07-reproducibilidad/JS-003.test.cjs"
+      ],
+      "exit": 0,
+      "stdout": "pruebas.stdout.txt",
+      "stderr": "pruebas.stderr.txt"
+    }
+  ]
+}

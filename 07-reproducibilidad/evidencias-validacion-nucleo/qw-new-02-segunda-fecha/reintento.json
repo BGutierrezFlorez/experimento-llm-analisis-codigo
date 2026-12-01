@@ -1,0 +1,39 @@
+{
+  "versiones": "java-version.stderr.txt; javac-version.stdout.txt",
+  "sha256_original": "d671f6f800e1f60ca97a769bf6d2bd8edca375434fc5e2914a7f4cb5145cd249",
+  "sha256_copia": "f0242d1789c50a01da8797caa6c1e7858575a5fd581153c35d1198a6ad8c9102",
+  "compilacion": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.exe",
+      "-encoding",
+      "UTF-8",
+      "-Xlint:all",
+      "-d",
+      "classes",
+      "JavaHoraActual.java"
+    ],
+    "cwd": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\qw-new-02-fecha-d1f57b1f1dce43f3a9d7064b39a94a26",
+    "inicio_utc": "2026-11-28T02:58:53.9612870+00:00",
+    "fin_utc": "2026-11-28T02:58:54.6342178+00:00",
+    "codigo_salida": 0,
+    "stdout": "compilacion-reintento.stdout.txt",
+    "stderr": "compilacion-reintento.stderr.txt"
+  },
+  "ejecucion": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\java.exe",
+      "-Dstdout.encoding=UTF-8",
+      "-cp",
+      "classes",
+      "JavaHoraActual"
+    ],
+    "cwd": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\qw-new-02-fecha-d1f57b1f1dce43f3a9d7064b39a94a26",
+    "inicio_utc": "2026-11-28T02:58:54.6441795+00:00",
+    "fin_utc": "2026-11-28T02:58:54.7988115+00:00",
+    "codigo_salida": 0,
+    "stdout": "ejecucion.stdout.txt",
+    "stderr": "ejecucion.stderr.txt"
+  },
+  "conforme": true,
+  "sha256_clase": "67d7e1ab4299d0c26ac7fe0cd59b191a6a98be7d37cc4a39a96c9439057fb8c5"
+}

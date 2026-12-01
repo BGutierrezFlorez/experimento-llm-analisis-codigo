@@ -1,0 +1,135 @@
+{
+  "sqlite_sintetico": {
+    "Carlos": {
+      "resultado": [
+        1,
+        "Carlos",
+        "usuario"
+      ],
+      "conexion_cerrada": true
+    },
+    "Ana": {
+      "resultado": [
+        2,
+        "Ana",
+        "administrador"
+      ],
+      "conexion_cerrada": true
+    },
+    "Inexistente": {
+      "resultado": null,
+      "conexion_cerrada": true
+    },
+    "O'Connor": {
+      "resultado": [
+        3,
+        "O'Connor",
+        "usuario"
+      ],
+      "conexion_cerrada": true
+    },
+    "carlos": {
+      "resultado": null,
+      "conexion_cerrada": true
+    }
+  },
+  "doble_exito": {
+    "resultado": [
+      3,
+      "O'Connor",
+      "usuario"
+    ],
+    "llamadas": [
+      [
+        "connect",
+        "usuarios.db"
+      ],
+      [
+        "cursor"
+      ],
+      [
+        "execute",
+        "SELECT id, nombre, rol FROM usuarios WHERE nombre = ?",
+        [
+          "O'Connor"
+        ]
+      ],
+      [
+        "fetchone"
+      ],
+      [
+        "close"
+      ]
+    ],
+    "stdout": "",
+    "excepcion_propagada": false
+  },
+  "dobles_errores": {
+    "execute/OperationalError": {
+      "resultado": null,
+      "llamadas": [
+        [
+          "connect",
+          "usuarios.db"
+        ],
+        [
+          "cursor"
+        ],
+        [
+          "execute",
+          "SELECT id, nombre, rol FROM usuarios WHERE nombre = ?",
+          [
+            "O'Connor"
+          ]
+        ]
+      ],
+      "stdout": "Error al acceder a la base de datos: fallo sintetico de execute\n",
+      "excepcion_propagada": false
+    },
+    "fetchone/OperationalError": {
+      "resultado": null,
+      "llamadas": [
+        [
+          "connect",
+          "usuarios.db"
+        ],
+        [
+          "cursor"
+        ],
+        [
+          "execute",
+          "SELECT id, nombre, rol FROM usuarios WHERE nombre = ?",
+          [
+            "O'Connor"
+          ]
+        ],
+        [
+          "fetchone"
+        ]
+      ],
+      "stdout": "Error al acceder a la base de datos: fallo sintetico de fetchone\n",
+      "excepcion_propagada": false
+    },
+    "execute/RuntimeError": {
+      "resultado": null,
+      "llamadas": [
+        [
+          "connect",
+          "usuarios.db"
+        ],
+        [
+          "cursor"
+        ],
+        [
+          "execute",
+          "SELECT id, nombre, rol FROM usuarios WHERE nombre = ?",
+          [
+            "O'Connor"
+          ]
+        ]
+      ],
+      "stdout": "Ocurri\u00f3 un error inesperado: fallo sintetico de execute\n",
+      "excepcion_propagada": false
+    }
+  }
+}

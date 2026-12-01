@@ -1,0 +1,158 @@
+{
+  "nucleo": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\nucleo-22",
+  "segunda_copia": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\plantillas-31",
+  "trabajo_java": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\trabajo-java",
+  "archivos": [
+    {
+      "ruta": "03-codigo-pruebas/Java/JAVA-001-qwen-captura13/JavaHoraActual.java",
+      "git": "Sin seguimiento",
+      "sha256": "d52e86a6d65e751d6cce0503b5739d2da80640593523dde597c07a1607b86bf6"
+    },
+    {
+      "ruta": "03-codigo-pruebas/Java/JavaHoraActualEvaluadorOllama.java",
+      "git": "Sin seguimiento",
+      "sha256": "f26a249efe50194624c17f0ec65f1e3784dd65671ddeefe8f270a58352bab1ca"
+    },
+    {
+      "ruta": "03-codigo-pruebas/javascript/JS-001 __ Registro de usuarios_final.js",
+      "git": "Sin seguimiento",
+      "sha256": "5c83afc4f50e1a676c3c8f30ac5e8e4429abe9b088ba4039343466aa513c6579"
+    },
+    {
+      "ruta": "03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js",
+      "git": "Rastreado",
+      "sha256": "08bf6e42759ee2971290714e5b2615ee5660ae7c1466286c054d6c1af6c30478"
+    },
+    {
+      "ruta": "03-codigo-pruebas/Python/03-codigo-prueba-corregido.py",
+      "git": "Rastreado",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "ruta": "03-codigo-pruebas/Python/03-codigo-prueba.py",
+      "git": "Rastreado",
+      "sha256": "06cc606c66a96ec3b41573d9afa51f9c8c38c4db11fa5908015b5269b33674af"
+    },
+    {
+      "ruta": "04-prompts/prompts-qwen.md",
+      "git": "Sin seguimiento",
+      "sha256": "887fca3a370bd3e41419865b0e5798003c4537ee2025774d2c2fff342844ef64"
+    },
+    {
+      "ruta": "07-reproducibilidad/Invoke-JS001Comprension.ENM-001.ps1",
+      "git": "Sin seguimiento",
+      "sha256": "8b8d14ca52ee1b858ab3a71ef7792ae7cd8a994cff595f35ee4bec714381181b"
+    },
+    {
+      "ruta": "07-reproducibilidad/JS-001-final.test.cjs",
+      "git": "Sin seguimiento",
+      "sha256": "cd5f1b12e369131c53740ae9c7d99014a88f02de53d3887e4f0a050d022dd706"
+    },
+    {
+      "ruta": "07-reproducibilidad/JS-003.test.cjs",
+      "git": "Sin seguimiento",
+      "sha256": "4c600b4d402755238163ffc46016d1fc974a352a384d85d2fe44a0d19b9dd44e"
+    },
+    {
+      "ruta": "07-reproducibilidad/preparacion-PY-001/referencia_evaluador.py",
+      "git": "Sin seguimiento",
+      "sha256": "5f14f08596fc82a859e32fbe799ef0ca0b64be720eb80b0f7d18da5c2ea391df"
+    },
+    {
+      "ruta": "07-reproducibilidad/PY-001.test.py",
+      "git": "Sin seguimiento",
+      "sha256": "079dd4ab99594419ef168c9f29fdb6dfd6b9ab843f43d446f2fab5abfd0a03f7"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JAVA-001-QW-NEW-02-01/codigo-original.java",
+      "git": "Sin seguimiento",
+      "sha256": "0e53943d009385b69d427fe609cf54d00de888a3fd335c05eb2fbe7e4219549c"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JAVA-001-QW-NEW-02-01/propuesta-qwen.java",
+      "git": "Sin seguimiento",
+      "sha256": "d671f6f800e1f60ca97a769bf6d2bd8edca375434fc5e2914a7f4cb5145cd249"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-001-QW-NEW-01-01/codigo-original.js",
+      "git": "Sin seguimiento",
+      "sha256": "c9359363e85fd1b509e65463b60260d0fc34ff5720634186e04cb32827ff4c3b"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-001-QW-NEW-03-01/codigo-original.js",
+      "git": "Sin seguimiento",
+      "sha256": "c9359363e85fd1b509e65463b60260d0fc34ff5720634186e04cb32827ff4c3b"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-001-QW-NEW-04-01/codigo-original.js",
+      "git": "Sin seguimiento",
+      "sha256": "c9359363e85fd1b509e65463b60260d0fc34ff5720634186e04cb32827ff4c3b"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-003-QW-NEW-05-01/codigo-original.js",
+      "git": "Sin seguimiento",
+      "sha256": "08bf6e42759ee2971290714e5b2615ee5660ae7c1466286c054d6c1af6c30478"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-003-QW-NEW-06-01/codigo-original.js",
+      "git": "Sin seguimiento",
+      "sha256": "08bf6e42759ee2971290714e5b2615ee5660ae7c1466286c054d6c1af6c30478"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-003-QW-NEW-07-01/codigo-original.js",
+      "git": "Sin seguimiento",
+      "sha256": "08bf6e42759ee2971290714e5b2615ee5660ae7c1466286c054d6c1af6c30478"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-003-QW-NEW-08-01/codigo-original.js",
+      "git": "Sin seguimiento",
+      "sha256": "08bf6e42759ee2971290714e5b2615ee5660ae7c1466286c054d6c1af6c30478"
+    },
+    {
+      "ruta": "package.json",
+      "git": "Rastreado",
+      "sha256": "d703310615d28009a45791d4f15c38ae73cb0a0c1ef7febd534e44f4284df8d5"
+    }
+  ],
+  "prompts_adicionales_autorizados": [
+    {
+      "ruta": "07-reproducibilidad/sesiones/JAVA-001-QW-NEW-02-01/prompt.txt",
+      "sha256": "b6d29738f8fe40448fdb24730cee573741a4bfd9cc410865e5f51b85f8748417"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-001-QW-NEW-01-01/prompt.txt",
+      "sha256": "fc92905721f6c1576c6ef51594aef09b1531eb365f79390ce128e12fec503326"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-001-QW-NEW-03-01/prompt.txt",
+      "sha256": "3e459eb8825d87df57c1d86257e75bc38313d9d9ab74102a14249b16c067630e"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-001-QW-NEW-04-01/prompt.txt",
+      "sha256": "444469406d6c76761eaf2780ace3168c70d6697f1227aee4d565718e02f51ebe"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-003-QW-NEW-05-01/prompt.txt",
+      "sha256": "9768739b72d9b9fd3e8bab6d0c9ac4c86cf0bd1a26e8ce0e3d1f85446b72dd67"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-003-QW-NEW-06-01/prompt.txt",
+      "sha256": "0bf72aa50a76d62642f8102b2f96a8e041cebb102490572c8adc0ac6f70a4dc5"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-003-QW-NEW-07-01/prompt.txt",
+      "sha256": "58d19b77106b58e881d0be00ceb9f33e0bffaf7b2a9430365c54d8fc10e0a4eb"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/JS-003-QW-NEW-08-01/prompt.txt",
+      "sha256": "645ddd2a7f43fff4d1533b528c02728f4c0289b1a45197b83199ffb55a09c4d8"
+    },
+    {
+      "ruta": "07-reproducibilidad/sesiones/PY-001-QW-NEW-09-01/prompt.txt",
+      "sha256": "cca69b840ad74b7981ab3f9f13cda7a366fa009156f7f037f407b16359de3d8d"
+    }
+  ],
+  "nucleo_initial": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+  "segunda_copia_initial": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\plantillas-31",
+  "trabajo_java_initial": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\trabajo-java"
+}

@@ -1,0 +1,53 @@
+--- Invoke-JS001Comprension.ps1
++++ Invoke-JS001Comprension.ENM-001.ps1
+@@ -32,6 +32,12 @@
+ $source = $definition.Source
+ $archiveName = $definition.Archive
+ $checkModel = $caseId -in 'JS-003', 'PY-001'
++# ENM-001: las tres plantillas pendientes utilizan Ollama 0.40.19.
++$expectedOllamaVersion = if ($Template -in 'QW-NEW-10', 'QW-NEW-11', 'QW-NEW-12') {
++    '0.40.19'
++} else {
++    '0.40.18'
++}
+ 
+ function Get-SourceHash([byte[]] $Code) {
+     [Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($Code)).ToLowerInvariant()
+@@ -62,13 +68,13 @@
+         $bytes = [IO.File]::ReadAllBytes($path)
+         if ((Get-SourceHash $bytes) -cne $resolved.Hash) { throw "Original distinto para $id." }
+         $effective = Get-EffectivePrompt $id $resolved $bytes
+-        if ($historical) {
++        if ($historical -or $id -eq 'QW-NEW-09') {
+             $archived = [IO.File]::ReadAllBytes((Join-Path $archivedDir 'prompt.txt'))
+             if ([Convert]::ToBase64String($utf8.GetBytes($effective)) -cne [Convert]::ToBase64String($archived)) {
+                 throw "El prompt reconstruido difiere de la captura $sessionId."
+             }
+         }
+-        $verification = if ($historical) { 'prompt archivado idéntico' } else { 'original y plantilla verificados' }
++        $verification = if ($historical -or $id -eq 'QW-NEW-09') { 'prompt archivado idéntico' } else { 'original y plantilla verificados' }
+         Write-Output "$sessionId | $($resolved.Source) | $($resolved.Archive) | $verification"
+     }
+     return
+@@ -136,8 +142,8 @@
+         }
+     }
+     if (($Template -eq 'QW-NEW-04' -or $checkModel) -and (
+-        $clientVersion -cne 'ollama version is 0.40.18' -or
+-        $version.version -cne '0.40.18' -or
++        $clientVersion -cne "ollama version is $expectedOllamaVersion" -or
++        $version.version -cne $expectedOllamaVersion -or
+         $model[0].details.quantization_level -cne 'Q4_K_M' -or
+         $model[0].digest -cne 'd8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04')) {
+         throw "La versión de Ollama, la cuantización o el digest difieren del protocolo $Template."
+@@ -190,8 +196,8 @@
+ }
+ if ($checkModel) {
+     $clientVersion = (& ollama --version | Out-String).Trim()
+-    if ($LASTEXITCODE -ne 0 -or $clientVersion -cne 'ollama version is 0.40.18' -or
+-        $current.version -cne '0.40.18' -or
++    if ($LASTEXITCODE -ne 0 -or $clientVersion -cne "ollama version is $expectedOllamaVersion" -or
++        $current.version -cne $expectedOllamaVersion -or
+         !($models.models | Where-Object { $_.name -ceq 'qwen3.5:4b' -and
+             $_.digest -ceq 'd8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04' -and
+             $_.details.quantization_level -ceq 'Q4_K_M' })) {

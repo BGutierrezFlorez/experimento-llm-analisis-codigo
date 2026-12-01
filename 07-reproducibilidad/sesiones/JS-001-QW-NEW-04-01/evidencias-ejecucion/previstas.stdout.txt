@@ -1,0 +1,70 @@
+{
+  example: {
+    load: {
+      returned: { nombre: 'Carlos', edad: 20, correo: 'carlos@email.com' },
+      exception: null
+    },
+    exampleLogs: [
+      [
+        'Usuario registrado:',
+        { nombre: 'Carlos', edad: 20, correo: 'carlos@email.com' }
+      ]
+    ]
+  },
+  cases: [
+    {
+      inputs: [ 'Carlos', 20 ],
+      loadException: null,
+      outcome: {
+        returned: { nombre: 'Carlos', edad: 20, correo: 'carlos@email.com' },
+        exception: null
+      },
+      logs: [
+        [
+          'Usuario registrado:',
+          { nombre: 'Carlos', edad: 20, correo: 'carlos@email.com' }
+        ]
+      ]
+    },
+    {
+      inputs: [ 'Carlos', 18 ],
+      loadException: null,
+      outcome: {
+        returned: { nombre: 'Carlos', edad: 18, correo: 'carlos@email.com' },
+        exception: null
+      },
+      logs: [
+        [
+          'Usuario registrado:',
+          { nombre: 'Carlos', edad: 18, correo: 'carlos@email.com' }
+        ]
+      ]
+    },
+    {
+      inputs: [ '', 20 ],
+      loadException: null,
+      outcome: { returned: undefined, exception: null },
+      logs: [ [ 'El nombre es obligatorio' ] ]
+    },
+    {
+      inputs: [ 'Carlos', 17 ],
+      loadException: null,
+      outcome: { returned: undefined, exception: null },
+      logs: [ [ 'El usuario debe ser mayor de edad' ] ]
+    },
+    {
+      inputs: [ 'Carlos', '20' ],
+      loadException: null,
+      outcome: {
+        returned: { nombre: 'Carlos', edad: '20', correo: 'carlos@email.com' },
+        exception: null
+      },
+      logs: [
+        [
+          'Usuario registrado:',
+          { nombre: 'Carlos', edad: '20', correo: 'carlos@email.com' }
+        ]
+      ]
+    }
+  ]
+}

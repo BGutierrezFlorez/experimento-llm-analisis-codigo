@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Identifica los defectos demostrables del fragmento Python y explica sus consecuencias. Entrega una función completa que pueda comprobarse con una base SQLite sintética. Conserva la interfaz y el resultado que se desprende del fragmento. Distingue los cambios necesarios de las mejoras opcionales y propón casos de prueba. No uses bases reales ni afirmes haber ejecutado pruebas.\n```python\nimport sqlite3def obtener_usuario(nombre_usuario):    conexion = sqlite3.connect(\"usuarios.db\")    cursor = conexion.cursor()    consulta = \"SELECT id, nombre, rol FROM usuarios WHERE nombre = '\" + nombre_usuario + \"'\"    cursor.execute(consulta)    resultado = cursor.fetchone()    conexion.close()    return resultado\n```\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

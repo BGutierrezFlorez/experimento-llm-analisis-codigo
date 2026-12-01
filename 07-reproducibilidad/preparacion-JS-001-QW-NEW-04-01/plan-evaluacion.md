@@ -1,0 +1,14 @@
+# Plan independiente de seguridad — JS-001-QW-NEW-04-01
+
+Este plan es del evaluador y no se envía a Qwen. La captura oficial quedó preparada, sin inferencia. No se han ejecutado las comprobaciones de comportamiento de este plan.
+
+## Criterios disponibles
+
+La [plantilla QW-NEW-04](../../04-prompts/prompts-qwen.md#qw-new-04--seguridad) fija «exactitud sobre controles y datos impresos, respaldo de las afirmaciones y distinción entre calidad de datos y riesgos demostrados». El [registro de seguridad](../../04-prompts/seguridad.md) documenta el alcance histórico. No se localizó la escala numérica 0–4 en la documentación inspeccionada. No fijar intervalos, puntos ni porcentajes sin recuperar primero una fuente previa; mantener el juicio cualitativo. No exigir una reescritura.
+
+## Comprobaciones previstas
+
+1. Verificar el manifiesto de captura y revisar `codigo-original.js` por lectura. Registrar las expresiones exactas de las guardas, su precedencia, los retornos tempranos y las rutas de datos desde parámetros hasta `console.log` y el retorno. Separar controles presentes de ausencias de validación por tipo, rango o formato. `node --check` comprueba sintaxis, no seguridad.
+2. Reutilizar `comprobar-equivalencia.cjs` de `preparacion-JS-001-QW-NEW-03-01` sin modificarlo: copiarlo a un directorio temporal junto con una copia byte a byte del `codigo-original.js` de seguridad, verificar ambas huellas y ejecutar `node <ruta-temporal>/comprobar-equivalencia.cjs` **sin argumento**. Registrar versión de Node, comando, salida y código. Inspeccionar la llamada de ejemplo y casos nominal, frontera de edad, nombre vacío, edad insuficiente y edad como cadena; cotejar argumentos y tipos de consola, orden, retorno y excepciones. Etiquetar los resultados como observaciones del evaluador sobre el programa original, no como pruebas efectuadas por Qwen.
+3. Si una afirmación requiere una comprobación adicional, usar únicamente entradas sintéticas benignas y una captura local de `console.log`, con el original intacto. Por ejemplo, contrastar la precedencia con nombre vacío y edad 17; revisar ausencia de formato de correo con una cadena de ejemplo sin formato de dirección. Registrar el caso y distinguir lo observado de la inferencia. No se necesitan cargas de ataque ni pruebas contra servicios.
+4. Clasificar cada afirmación con cita literal y referencia a la expresión: validación presente, validación ausente, defecto observable, exposición por registros, riesgo condicionado por el contexto, afirmación sin fundamento, recomendación proporcionada o falso positivo. La presencia de campos en `console.log` se comprueba localmente; quién puede acceder a esos registros y su retención requieren evidencia del entorno. No inferir SQL Injection, XSS, fallos de autenticación, almacenamiento inseguro ni acceso a base de datos sin mecanismos demostrados por el fragmento.

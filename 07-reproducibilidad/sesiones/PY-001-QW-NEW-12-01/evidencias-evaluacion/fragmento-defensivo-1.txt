@@ -1,0 +1,2 @@
+    # Código corregido
+    cursor.execute("SELECT id, nombre, rol FROM usuarios WHERE nombre = ?", (nombre_usuario,))

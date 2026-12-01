@@ -1,0 +1,1158 @@
+{
+  "total": 25,
+  "p": 1,
+  "ps": 500,
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 25
+  },
+  "effortTotal": 1012,
+  "debtTotal": 1012,
+  "issues": [
+    {
+      "key": "AaHtIGwi__PPVWbG1Zgn",
+      "rule": "githubactions:S8541",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/pytest.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 38,
+      "hash": "8ba2f524988a5cc075e5ec2d9686cb4a",
+      "textRange": {
+        "startLine": 38,
+        "endLine": 38,
+        "startOffset": 8,
+        "endOffset": 29
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2023-01-28T07:19:11+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwi__PPVWbG1Zgo",
+      "rule": "githubactions:S8544",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/pytest.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 38,
+      "hash": "8ba2f524988a5cc075e5ec2d9686cb4a",
+      "textRange": {
+        "startLine": 38,
+        "endLine": 38,
+        "startOffset": 8,
+        "endOffset": 39
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [],
+      "creationDate": "2023-01-28T07:19:11+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwi__PPVWbG1Zgp",
+      "rule": "githubactions:S8541",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/pytest.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 39,
+      "hash": "9aedc2a1f7be6c27822cfbdfde06a50a",
+      "textRange": {
+        "startLine": 39,
+        "endLine": 39,
+        "startOffset": 8,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2023-01-28T07:19:11+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwi__PPVWbG1Zgq",
+      "rule": "githubactions:S8544",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/pytest.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 39,
+      "hash": "9aedc2a1f7be6c27822cfbdfde06a50a",
+      "textRange": {
+        "startLine": 39,
+        "endLine": 39,
+        "startOffset": 8,
+        "endOffset": 49
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [],
+      "creationDate": "2023-01-28T07:19:11+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGtz__PPVWbG1Zga",
+      "rule": "githubactions:S7637",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/lint.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 17,
+      "hash": "bd03cbe6f6bd4e6f84fcb6f732ed9e49",
+      "textRange": {
+        "startLine": 17,
+        "endLine": 17,
+        "startOffset": 12,
+        "endOffset": 28
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Use full commit SHA hash for this dependency.",
+      "effort": "30min",
+      "debt": "30min",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "cwe",
+        "former-hotspot"
+      ],
+      "creationDate": "2021-03-25T17:12:59+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "HIGH"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGtz__PPVWbG1Zgb",
+      "rule": "githubactions:S8541",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/lint.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 20,
+      "hash": "8ba2f524988a5cc075e5ec2d9686cb4a",
+      "textRange": {
+        "startLine": 20,
+        "endLine": 20,
+        "startOffset": 8,
+        "endOffset": 29
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2021-03-25T17:03:40+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGtz__PPVWbG1Zgc",
+      "rule": "githubactions:S8544",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/lint.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 20,
+      "hash": "8ba2f524988a5cc075e5ec2d9686cb4a",
+      "textRange": {
+        "startLine": 20,
+        "endLine": 20,
+        "startOffset": 8,
+        "endOffset": 39
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [],
+      "creationDate": "2021-03-25T17:03:40+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGtz__PPVWbG1Zgd",
+      "rule": "githubactions:S8541",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/lint.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 21,
+      "hash": "9aedc2a1f7be6c27822cfbdfde06a50a",
+      "textRange": {
+        "startLine": 21,
+        "endLine": 21,
+        "startOffset": 8,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2021-03-25T17:03:40+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGtz__PPVWbG1Zge",
+      "rule": "githubactions:S8544",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/lint.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 21,
+      "hash": "9aedc2a1f7be6c27822cfbdfde06a50a",
+      "textRange": {
+        "startLine": 21,
+        "endLine": 21,
+        "startOffset": 8,
+        "endOffset": 49
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [],
+      "creationDate": "2021-03-25T17:03:40+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGvJ__PPVWbG1Zgf",
+      "rule": "githubactions:S8541",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/update-release-docs.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 14,
+      "hash": "8ba2f524988a5cc075e5ec2d9686cb4a",
+      "textRange": {
+        "startLine": 14,
+        "endLine": 14,
+        "startOffset": 8,
+        "endOffset": 29
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2021-03-07T04:24:39+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGvJ__PPVWbG1Zgg",
+      "rule": "githubactions:S8544",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/update-release-docs.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 14,
+      "hash": "8ba2f524988a5cc075e5ec2d9686cb4a",
+      "textRange": {
+        "startLine": 14,
+        "endLine": 14,
+        "startOffset": 8,
+        "endOffset": 39
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [],
+      "creationDate": "2021-03-07T04:24:39+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGvJ__PPVWbG1Zgh",
+      "rule": "githubactions:S8541",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/update-release-docs.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 15,
+      "hash": "bbc2663da12e06e6ebb502eb24e2fae8",
+      "textRange": {
+        "startLine": 15,
+        "endLine": 15,
+        "startOffset": 8,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2021-03-07T04:24:39+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGvJ__PPVWbG1Zgi",
+      "rule": "githubactions:S8544",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/update-release-docs.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 15,
+      "hash": "bbc2663da12e06e6ebb502eb24e2fae8",
+      "textRange": {
+        "startLine": 15,
+        "endLine": 15,
+        "startOffset": 8,
+        "endOffset": 28
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "cadamrun@gmail.com",
+      "tags": [],
+      "creationDate": "2021-03-07T04:24:39+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwm__PPVWbG1Zgx",
+      "rule": "javascript:S1848",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termy.js",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 9,
+      "hash": "0bb9e224c6bee5e5204ff88c4d4f0baa",
+      "textRange": {
+        "startLine": 9,
+        "endLine": 9,
+        "startOffset": 8,
+        "endOffset": 20
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Either remove this useless object instantiation of \"Termynal\" or use it.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "cadamrun@gmail.com",
+      "tags": [],
+      "creationDate": "2021-01-02T22:04:45+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "BUG",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwm__PPVWbG1Zgy",
+      "rule": "javascript:S2703",
+      "severity": "BLOCKER",
+      "component": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termy.js",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 35,
+      "hash": "de6fd378ce9ad4fd3f864f3c77583953",
+      "textRange": {
+        "startLine": 35,
+        "endLine": 35,
+        "startOffset": 24,
+        "endOffset": 33
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Add the \"let\", \"const\" or \"var\" keyword to this declaration of \"dataValue\" to make it explicit.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "pitfall"
+      ],
+      "creationDate": "2021-01-02T22:04:45+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "CODE_SMELL",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "CLEAR",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "BLOCKER"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGvK__PPVWbG1Zgj",
+      "rule": "githubactions:S8541",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/pypi-publish.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 38,
+      "hash": "8ba2f524988a5cc075e5ec2d9686cb4a",
+      "textRange": {
+        "startLine": 38,
+        "endLine": 38,
+        "startOffset": 8,
+        "endOffset": 29
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "32209255+awtkns@users.noreply.github.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2020-12-29T04:38:11+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGvK__PPVWbG1Zgk",
+      "rule": "githubactions:S8544",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/pypi-publish.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 38,
+      "hash": "8ba2f524988a5cc075e5ec2d9686cb4a",
+      "textRange": {
+        "startLine": 38,
+        "endLine": 38,
+        "startOffset": 8,
+        "endOffset": 39
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "32209255+awtkns@users.noreply.github.com",
+      "tags": [],
+      "creationDate": "2020-12-29T04:38:11+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGvK__PPVWbG1Zgl",
+      "rule": "githubactions:S8541",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/pypi-publish.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 39,
+      "hash": "4c5a488e04af7eda1a7721f9ec66e71d",
+      "textRange": {
+        "startLine": 39,
+        "endLine": 39,
+        "startOffset": 8,
+        "endOffset": 19
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Omitting \"--only-binary :all:\" can lead to the execution of setup scripts. Make sure it is safe here.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "32209255+awtkns@users.noreply.github.com",
+      "tags": [
+        "cwe"
+      ],
+      "creationDate": "2020-12-29T04:38:11+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "TRUSTWORTHY",
+      "cleanCodeAttributeCategory": "RESPONSIBLE",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGvK__PPVWbG1Zgm",
+      "rule": "githubactions:S8544",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:.github/workflows/pypi-publish.yml",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 39,
+      "hash": "4c5a488e04af7eda1a7721f9ec66e71d",
+      "textRange": {
+        "startLine": 39,
+        "endLine": 39,
+        "startOffset": 8,
+        "endOffset": 30
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Using dependencies without locking resolved versions is security-sensitive.",
+      "effort": "1h",
+      "debt": "1h",
+      "author": "32209255+awtkns@users.noreply.github.com",
+      "tags": [],
+      "creationDate": "2020-12-29T04:38:11+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "VULNERABILITY",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "COMPLETE",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "SECURITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwl__PPVWbG1Zgr",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termynal.js",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 34,
+      "hash": "5e52ac439a2dddc73974ba7604e93f27",
+      "textRange": {
+        "startLine": 34,
+        "endLine": 34,
+        "startOffset": 15,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseFloat` over `parseFloat`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2020-12-19T22:34:48+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "CODE_SMELL",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwl__PPVWbG1Zgs",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termynal.js",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 36,
+      "hash": "b107b01e4f3c518b54a17cc5e8084a6f",
+      "textRange": {
+        "startLine": 36,
+        "endLine": 36,
+        "startOffset": 15,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseFloat` over `parseFloat`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2020-12-19T22:34:48+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "CODE_SMELL",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwl__PPVWbG1Zgt",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termynal.js",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 38,
+      "hash": "474904e158464a74b91b6c13fa1f91e2",
+      "textRange": {
+        "startLine": 38,
+        "endLine": 38,
+        "startOffset": 15,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseFloat` over `parseFloat`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2020-12-19T22:34:48+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "CODE_SMELL",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwl__PPVWbG1Zgu",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termynal.js",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 40,
+      "hash": "130190b3874be49aeac495c98c8405d1",
+      "textRange": {
+        "startLine": 40,
+        "endLine": 40,
+        "startOffset": 15,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseFloat` over `parseFloat`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2020-12-19T22:34:48+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "CODE_SMELL",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwl__PPVWbG1Zgv",
+      "rule": "javascript:S7773",
+      "severity": "MINOR",
+      "component": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termynal.js",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 44,
+      "hash": "921a8579c2227d03ae9f4e692eb2b049",
+      "textRange": {
+        "startLine": 44,
+        "endLine": 44,
+        "startOffset": 15,
+        "endOffset": 25
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Prefer `Number.parseFloat` over `parseFloat`.",
+      "effort": "2min",
+      "debt": "2min",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "convention",
+        "editable-source",
+        "es2015"
+      ],
+      "creationDate": "2020-12-19T22:34:48+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "CODE_SMELL",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "CONVENTIONAL",
+      "cleanCodeAttributeCategory": "CONSISTENT",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        },
+        {
+          "softwareQuality": "MAINTAINABILITY",
+          "severity": "LOW"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    },
+    {
+      "key": "AaHtIGwl__PPVWbG1Zgw",
+      "rule": "javascript:S9383",
+      "severity": "MAJOR",
+      "component": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termynal.js",
+      "project": "lukaspardo_fastapi-crudrouter",
+      "line": 90,
+      "hash": "a0005bc171b82019f92bc3e1ff1b5257",
+      "textRange": {
+        "startLine": 90,
+        "endLine": 90,
+        "startOffset": 8,
+        "endOffset": 21
+      },
+      "flows": [],
+      "status": "OPEN",
+      "message": "Promises must be awaited, end with a call to .catch, end with a call to .then with a rejection handler or be explicitly marked as ignored with the `void` operator.",
+      "effort": "5min",
+      "debt": "5min",
+      "author": "cadamrun@gmail.com",
+      "tags": [
+        "async",
+        "es2017",
+        "promise",
+        "type-dependent"
+      ],
+      "creationDate": "2020-12-19T22:34:48+0000",
+      "updateDate": "2026-11-18T05:27:44+0000",
+      "type": "BUG",
+      "organization": "lukaspardo",
+      "cleanCodeAttribute": "LOGICAL",
+      "cleanCodeAttributeCategory": "INTENTIONAL",
+      "impacts": [
+        {
+          "softwareQuality": "RELIABILITY",
+          "severity": "MEDIUM"
+        }
+      ],
+      "issueStatus": "OPEN",
+      "projectName": "fastapi-crudrouter",
+      "internalTags": [],
+      "lastChangeAnalysisUuid": "86ba5e16-9aaf-4996-a442-932d0969d797",
+      "lastChangeSource": "ANALYSIS",
+      "producer": "SCANNER"
+    }
+  ],
+  "components": [
+    {
+      "organization": "lukaspardo",
+      "key": "lukaspardo_fastapi-crudrouter:.github/workflows/pypi-publish.yml",
+      "uuid": "AaHtIGk3__PPVWbG1ZgF",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "pypi-publish.yml",
+      "longName": ".github/workflows/pypi-publish.yml",
+      "path": ".github/workflows/pypi-publish.yml"
+    },
+    {
+      "organization": "lukaspardo",
+      "key": "lukaspardo_fastapi-crudrouter:.github/workflows/pytest.yml",
+      "uuid": "AaHtIGk3__PPVWbG1ZgG",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "pytest.yml",
+      "longName": ".github/workflows/pytest.yml",
+      "path": ".github/workflows/pytest.yml"
+    },
+    {
+      "organization": "lukaspardo",
+      "key": "lukaspardo_fastapi-crudrouter:.github/workflows/lint.yml",
+      "uuid": "AaHtIGk3__PPVWbG1ZgD",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "lint.yml",
+      "longName": ".github/workflows/lint.yml",
+      "path": ".github/workflows/lint.yml"
+    },
+    {
+      "organization": "lukaspardo",
+      "key": "lukaspardo_fastapi-crudrouter:.github/workflows/update-release-docs.yml",
+      "uuid": "AaHtIGk3__PPVWbG1ZgE",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "update-release-docs.yml",
+      "longName": ".github/workflows/update-release-docs.yml",
+      "path": ".github/workflows/update-release-docs.yml"
+    },
+    {
+      "organization": "lukaspardo",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termynal.js",
+      "uuid": "AaHtIGk3__PPVWbG1ZgR",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "termynal.js",
+      "longName": "docs/en/docs/js/termynal.js",
+      "path": "docs/en/docs/js/termynal.js"
+    },
+    {
+      "organization": "lukaspardo",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termy.js",
+      "uuid": "AaHtIGk3__PPVWbG1ZgS",
+      "enabled": true,
+      "qualifier": "FIL",
+      "name": "termy.js",
+      "longName": "docs/en/docs/js/termy.js",
+      "path": "docs/en/docs/js/termy.js"
+    },
+    {
+      "organization": "lukaspardo",
+      "key": "lukaspardo_fastapi-crudrouter",
+      "uuid": "AaHtCvnbU_NefFg-CuXm",
+      "enabled": true,
+      "qualifier": "TRK",
+      "name": "fastapi-crudrouter",
+      "longName": "fastapi-crudrouter"
+    }
+  ],
+  "organizations": [
+    {
+      "key": "lukaspardo",
+      "name": "lukaspardo"
+    }
+  ],
+  "facets": []
+}

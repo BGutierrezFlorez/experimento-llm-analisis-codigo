@@ -1,0 +1,42 @@
+[
+  {
+    "argv": [
+      "python.exe",
+      "-I",
+      "-B",
+      "-c",
+      "import sys, sqlite3; print(sys.version); print(sqlite3.sqlite_version); assert sys.implementation.name == \"cpython\" and sys.version_info[:3] == (3, 14, 10) and sqlite3.sqlite_version == \"3.50.4\""
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "entorno-python.stdout.txt",
+    "stderr": "entorno-python.stderr.txt"
+  },
+  {
+    "argv": [
+      "python.exe",
+      "-I",
+      "-B",
+      "07-reproducibilidad/PY-001.test.py",
+      "-v"
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "pruebas.stdout.txt",
+    "stderr": "pruebas.stderr.txt"
+  },
+  {
+    "argv": [
+      "pwsh.exe",
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "07-reproducibilidad/Invoke-JS001Comprension.ps1",
+      "-VerifyTemplates"
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "plantillas.stdout.txt",
+    "stderr": "plantillas.stderr.txt"
+  }
+]

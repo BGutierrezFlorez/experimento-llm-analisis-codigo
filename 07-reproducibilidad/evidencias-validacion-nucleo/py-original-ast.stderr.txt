@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import ast; from pathlib import Path; ast.parse(Path('03-codigo-pruebas/Python/03-codigo-prueba.py').read_bytes())
+                                          ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\BRATCINEY\AppData\Local\Programs\Python\Python315\Lib\ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version, optimize=optimize,
+                   module=module)
+  File "<unknown>", line 1
+    import sqlite3def obtener_usuario(nombre_usuario):    conexion = sqlite3.connect("usuarios.db")    cursor = conexion.cursor()    consulta = "SELECT id, nombre, rol FROM usuarios WHERE nombre = '" + nombre_usuario + "'"    cursor.execute(consulta)    resultado = cursor.fetchone()    conexion.close()    return resultado
+                      ^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax

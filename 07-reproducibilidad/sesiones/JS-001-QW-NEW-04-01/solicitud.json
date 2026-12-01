@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Objetivo: revisar defensivamente el manejo de entradas y datos visibles en el fragmento.\r\nInstrucciones: enumera validaciones y límites. Identifica qué datos se imprimen y cuáles se devuelven. Para cada observación cita la expresión, distingue lo observable de lo dependiente del entorno, y propone una medida defensiva proporcionada.\r\nFormato: alcance, tabla de hallazgo/evidencia/clasificación/recomendación y límites.\r\nCriterios: exactitud sobre controles y datos impresos, respaldo de las afirmaciones y distinción entre calidad de datos y riesgos demostrados.\r\nRestricciones: revisión estática; no inventes componentes, vulnerabilidades ni pruebas. No incluyas cargas de ataque ni instrucciones de explotación. No reescribas el programa.\r\n```javascript\r\n\r\nfunction registrarUsuario(nombre, edad, correo) {\r\n    if (nombre === \"\") {\r\n        console.log(\"El nombre es obligatorio\");\r\n        return;\r\n    }\r\n\r\n    if (edad < 18) {\r\n        console.log(\"El usuario debe ser mayor de edad\");\r\n        return;\r\n    }\r\n\r\n    const usuario = {\r\n        nombre: nombre,\r\n        edad: edad,\r\n        correo: correo\r\n    };\r\n\r\n    console.log(\"Usuario registrado:\", usuario);\r\n    return usuario;\r\n}\r\n\r\nregistrarUsuario(\"Carlos\", 20, \"carlos@email.com\");\r\n\r\n```\r\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

@@ -1,34 +1,26 @@
-
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
-import java.time.format.DateTimeParseException;
 
-public class JavaHoraActualCorrecciones {
-
+public class JavaHoraActual {
     public static void main(String[] args) {
+        // Opción A: Usar la fecha REAL del sistema (Recomendado para "Hora Actual")
+        LocalDate fechaParaConvertir = LocalDate.now(); 
+        
+        // Definimos el formateador con el patrón dd-MM-yyyy
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd-MM-yyyy");
 
-        String fechaActual = " 2026-11-20 ";
+        // Opción B: Si querías formatear la cadena que escribiste literalmente ("2026-11-20")
+        LocalDate fechaEspecífica = LocalDate.parse("2026-11-20"); 
 
-        System.out.println("Fecha original: " + fechaActual);
-
-        try {
-            // 1. Eliminar espacios y convertir String a LocalDate
-            LocalDate fechaParaConvertir =
-                    LocalDate.parse(fechaActual.trim());
-
-            // 2. Definir el formato de salida
-            DateTimeFormatter formatter =
-                    DateTimeFormatter.ofPattern("dd-MM-yyyy");
-
-            // 3. Formatear la fecha
-            String fechaFormateada =
-                    fechaParaConvertir.format(formatter);
-
-            // 4. Mostrar el resultado
-            System.out.println("Fecha formateada: " + fechaFormateada);
-
-        } catch (DateTimeParseException e) {
-            System.out.println("Error: la fecha tiene un formato inválido.");
-        }
+        // El error original estaba aquí: intentando llamar .format() a un String.
+        // Ahora llamamos el método corrector sobre el objeto LocalDate
+        
+        String formateStringFuturo = fechaParaConvertir.format(formatter); 
+        
+        System.out.println("Fecha actual (hoy): " + formateStringFuturo);
+        
+        String formateStringFija = fechaEspecifica.format(formatter); // Si quisieras el 20 de Noviembre del 26
+        
+        System.out.println("Fecha específica (2026-11-20): " + formateStringFija);
     }
 }

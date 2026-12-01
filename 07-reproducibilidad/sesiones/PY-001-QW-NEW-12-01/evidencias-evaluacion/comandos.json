@@ -1,0 +1,49 @@
+{
+  "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "sqlite": "3.53.4",
+  "comandos": {
+    "referencia": {
+      "argv": [
+        "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\PY-001.test.py",
+        "-v"
+      ],
+      "cwd_temporal": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\qw12-4utzo7aa",
+      "salida": 0,
+      "duracion_s": 0.3475993000001836,
+      "stdout": "referencia.stdout.txt",
+      "stderr": "referencia.stderr.txt",
+      "sha256_script": "079dd4ab99594419ef168c9f29fdb6dfd6b9ab843f43d446f2fab5abfd0a03f7"
+    },
+    "sqlite": {
+      "argv": [
+        "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\PY-001-QW-NEW-12-01\\evidencias-evaluacion\\comprobar-sqlite.py"
+      ],
+      "cwd_temporal": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\qw12-z86proqc",
+      "salida": 0,
+      "duracion_s": 0.12328559999969002,
+      "stdout": "sqlite.stdout.txt",
+      "stderr": "sqlite.stderr.txt",
+      "sha256_script": "15f109d324f8d53333b926c80f265b85ce36e6a3fbbbe556924622c491e32689"
+    },
+    "contexto": {
+      "argv": [
+        "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\PY-001-QW-NEW-11-01\\evidencias-evaluacion\\comprobar-contexto.py"
+      ],
+      "cwd_temporal": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\qw12-aoyd3vzq",
+      "salida": 0,
+      "duracion_s": 0.12742460000026767,
+      "stdout": "contexto.stdout.txt",
+      "stderr": "contexto.stderr.txt",
+      "sha256_script": "11cfd49b0d9eb54a431a9943032e5b1e5d9bb0cb5d69eb6a79ca87629c6dfc9b"
+    }
+  }
+}

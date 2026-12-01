@@ -1,0 +1,34 @@
+[
+  {
+    "argv": [
+      "node",
+      "--version"
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "node.stdout.txt",
+    "stderr": "node.stderr.txt"
+  },
+  {
+    "argv": [
+      "node",
+      "--test",
+      "07-reproducibilidad/JS-003.test.cjs"
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "referencia.stdout.txt",
+    "stderr": "referencia.stderr.txt"
+  },
+  {
+    "argv": [
+      "node",
+      "--test",
+      "07-reproducibilidad/sesiones/JS-003-QW-NEW-06-01/evidencias-ejecucion/JS-003-propuesta-qwen.test.cjs"
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "propuesta.stdout.txt",
+    "stderr": "propuesta.stderr.txt"
+  }
+]

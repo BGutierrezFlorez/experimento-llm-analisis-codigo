@@ -1,0 +1,36 @@
+# Transcripciones originales
+/05-resultados/respuestas-originales/** -text
+
+# Capturas de evidencia
+/02-entorno/evidencias/*.png binary
+
+# Fuentes vinculadas a las huellas de la nueva sesión JAVA-001
+/03-codigo-pruebas/Java/JAVA-001-qwen-captura13/JavaHoraActual.java -text
+/03-codigo-pruebas/Java/JavaHoraActualFinal.java -text
+/03-codigo-pruebas/Java/JavaHoraActualEvaluadorOllama.java -text
+
+# Conservar los bytes de la captura y la evaluación JAVA-001-QW-NEW-02-01
+/07-reproducibilidad/sesiones/JAVA-001-QW-NEW-02-01/** -text
+
+# Capturas y evaluaciones JavaScript selladas por sesión
+/07-reproducibilidad/sesiones/JS-001-QW-NEW-01-01/** -text
+/07-reproducibilidad/sesiones/JS-001-QW-NEW-03-01/** -text
+/07-reproducibilidad/sesiones/JS-001-QW-NEW-04-01/** -text
+
+# Artefactos sellados de la preparación de optimización
+/07-reproducibilidad/preparacion-JS-001-QW-NEW-03-01/codigo-original.js -text
+/07-reproducibilidad/preparacion-JS-001-QW-NEW-03-01/prompt.txt -text
+/07-reproducibilidad/preparacion-JS-001-QW-NEW-03-01/solicitud.json -text
+/07-reproducibilidad/preparacion-JS-001-QW-NEW-03-01/manifiesto-preliminar-sha256.txt -text
+
+# Fuente JS-001 verificada por SHA-256 y copia histórica de la propuesta Java
+"/03-codigo-pruebas/javascript/JS-001 — Registro de usuarios.js" -text
+/03-codigo-pruebas/Java/JavaHoraActualCorrecciones.java -text
+
+# JS-003: fuente y evidencias verificadas byte a byte
+/03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js -text
+/07-reproducibilidad/sesiones/JS-003-QW-NEW-05-01/** -text
+/07-reproducibilidad/sesiones/JS-003-QW-NEW-06-01/** -text
+/07-reproducibilidad/sesiones/JS-003-QW-NEW-07-01/** -text
+/07-reproducibilidad/sesiones/JS-003-QW-NEW-08-01/** -text
+/07-reproducibilidad/preparacion-JS-003/evidencias-referencia/** -text

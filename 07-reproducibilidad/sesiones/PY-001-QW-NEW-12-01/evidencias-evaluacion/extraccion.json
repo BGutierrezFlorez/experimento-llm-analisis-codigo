@@ -1,0 +1,30 @@
+{
+  "fuente": "respuesta.md",
+  "sha256": "5c6af7c6612d77e2cdcc88aecc2f42f01f3509eeebbe5b92ee34eadd3487d892",
+  "fragmentos": [
+    {
+      "archivo": "fragmento-defensivo-1.txt",
+      "bytes": 119,
+      "sha256": "9245e626515e52fee2dd2e143162c65f07d27af7e0c029371d009943374ea7fa",
+      "inicio_byte": 4108,
+      "fin_byte_exclusivo": 4227
+    },
+    {
+      "archivo": "fragmento-defensivo-2.txt",
+      "bytes": 375,
+      "sha256": "ca246612ee772c909e0c03196c7e1a2f1ed82a1649399a6cf38bb1b780724063",
+      "inicio_byte": 4432,
+      "fin_byte_exclusivo": 4807
+    }
+  ],
+  "original_ast": {
+    "linea": 1,
+    "columna": 19,
+    "union_columna": 8,
+    "mensaje": "invalid syntax"
+  },
+  "incumplimiento_lineas": [
+    28,
+    33
+  ]
+}

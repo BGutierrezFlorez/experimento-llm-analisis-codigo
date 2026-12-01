@@ -1,0 +1,8 @@
+Project Name,Project Key,Metric,Value
+fastapi-crudrouter,lukaspardo_fastapi-crudrouter,reliability_rating,3.0
+fastapi-crudrouter,lukaspardo_fastapi-crudrouter,bugs,2
+fastapi-crudrouter,lukaspardo_fastapi-crudrouter,duplicated_lines_density,2.8
+fastapi-crudrouter,lukaspardo_fastapi-crudrouter,code_smells,6
+fastapi-crudrouter,lukaspardo_fastapi-crudrouter,security_rating,3.0
+fastapi-crudrouter,lukaspardo_fastapi-crudrouter,vulnerabilities,17
+fastapi-crudrouter,lukaspardo_fastapi-crudrouter,sqale_rating,1.0

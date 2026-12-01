@@ -1,0 +1,42 @@
+▶ Puntuables
+  ✔ pedido pagado (3.7627ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+  ✔ pedido no pagado (1.8108ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+✔ Puntuables (6.5069ms)
+▶ Complementarias: caracterizacion de la propuesta
+  ✔ fallo de red (2.1755ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"fetch simulado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"fetch simulado"}}
+  ✔ JSON inválido (1.4092ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"rejected":"SyntaxError","origin":"json simulado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"rejected":"SyntaxError","origin":"json simulado"}}
+  ✔ objeto JSON vacio (1.372ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+  ✔ JSON null (1.342ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ✔ HTTP 404 (2.0199ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+  ✔ HTTP 500 (1.4639ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+  ✔ monto ausente (1.336ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":{"type":"undefined"}}}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":{"type":"undefined"}}}}
+  ✔ null (inválido solo bajo el contrato de cadena no vacía) (1.3558ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/null"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/null"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+✔ Complementarias: caracterizacion de la propuesta (13.2095ms)
+ℹ tests 10
+ℹ suites 2
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 113.0555

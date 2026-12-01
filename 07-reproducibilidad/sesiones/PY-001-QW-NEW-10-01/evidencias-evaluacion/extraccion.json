@@ -1,0 +1,20 @@
+[
+  {
+    "archivo": "solucion-qwen.py",
+    "fuente": "respuesta.md",
+    "sha256_fuente": "165805b73bae1fa2fdb0877467dc319eec708c2048efaf2aece70d2cee99dd1b",
+    "inicio_byte": 2547,
+    "fin_byte_exclusivo": 4345,
+    "sha256": "30c4c74fbfb55ae7475b181bc2451698990cd625784cccea379c10e462bbafbc",
+    "ast_parse": "válido"
+  },
+  {
+    "archivo": "suite-qwen.py",
+    "fuente": "respuesta.md",
+    "sha256_fuente": "165805b73bae1fa2fdb0877467dc319eec708c2048efaf2aece70d2cee99dd1b",
+    "inicio_byte": 4677,
+    "fin_byte_exclusivo": 8795,
+    "sha256": "fd54d1f221b04591ffcd255840bb5c92cb608c5357dc0f391f7f2ee866a9f968",
+    "ast_parse": "válido"
+  }
+]

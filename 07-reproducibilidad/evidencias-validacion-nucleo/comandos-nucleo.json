@@ -1,0 +1,313 @@
+{
+  "version-node": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.EXE",
+      "--version"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:53.317113+00:00",
+    "fin_utc": "2026-11-28T02:44:54.029953+00:00",
+    "duracion_s": 0.7128424000002269,
+    "codigo_salida": 0,
+    "esperado": "Versión local de Node.js",
+    "conforme": true,
+    "stdout": "version-node.stdout.txt",
+    "stderr": "version-node.stderr.txt"
+  },
+  "version-npm": {
+    "argv": [
+      "C:\\WINDOWS\\system32\\cmd.exe",
+      "/d",
+      "/c",
+      "C:\\Program Files\\nodejs\\npm.cmd",
+      "--version"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:54.030004+00:00",
+    "fin_utc": "2026-11-28T02:44:55.034764+00:00",
+    "duracion_s": 1.0047695999983262,
+    "codigo_salida": 0,
+    "esperado": "Versión local de npm",
+    "conforme": true,
+    "stdout": "version-npm.stdout.txt",
+    "stderr": "version-npm.stderr.txt"
+  },
+  "version-java": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\java.EXE",
+      "-version"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:55.034802+00:00",
+    "fin_utc": "2026-11-28T02:44:55.326317+00:00",
+    "duracion_s": 0.2915258000011818,
+    "codigo_salida": 0,
+    "esperado": "Versión local de Java",
+    "conforme": true,
+    "stdout": "version-java.stdout.txt",
+    "stderr": "version-java.stderr.txt"
+  },
+  "version-javac": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.EXE",
+      "-version"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:55.326349+00:00",
+    "fin_utc": "2026-11-28T02:44:55.591444+00:00",
+    "duracion_s": 0.2651110000006156,
+    "codigo_salida": 0,
+    "esperado": "Versión local de javac",
+    "conforme": true,
+    "stdout": "version-javac.stdout.txt",
+    "stderr": "version-javac.stderr.txt"
+  },
+  "version-python-sqlite": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+      "-I",
+      "-B",
+      "-c",
+      "import sys,sqlite3; print(sys.version); print(sqlite3.sqlite_version)"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:55.591494+00:00",
+    "fin_utc": "2026-11-28T02:44:55.672359+00:00",
+    "duracion_s": 0.08087460000024294,
+    "codigo_salida": 0,
+    "esperado": "Python y SQLite locales",
+    "conforme": true,
+    "stdout": "version-python-sqlite.stdout.txt",
+    "stderr": "version-python-sqlite.stderr.txt"
+  },
+  "version-ollama": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Ollama\\ollama.EXE",
+      "--version"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:55.672398+00:00",
+    "fin_utc": "2026-11-28T02:44:55.897551+00:00",
+    "duracion_s": 0.2251669999986916,
+    "codigo_salida": 0,
+    "esperado": "Versión de Ollama, sin inferencia",
+    "conforme": true,
+    "stdout": "version-ollama.stdout.txt",
+    "stderr": "version-ollama.stderr.txt"
+  },
+  "version-powershell-host": {
+    "argv": [
+      "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+      "-NoProfile",
+      "-Command",
+      "$PSVersionTable.PSVersion.ToString()"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:55.899062+00:00",
+    "fin_utc": "2026-11-28T02:44:56.139295+00:00",
+    "duracion_s": 0.24024420000023383,
+    "codigo_salida": 0,
+    "esperado": "Versión del shell anfitrión",
+    "conforme": true,
+    "stdout": "version-powershell-host.stdout.txt",
+    "stderr": "version-powershell-host.stderr.txt"
+  },
+  "js001-referencia-sintaxis": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.EXE",
+      "--check",
+      "03-codigo-pruebas/javascript/JS-001 __ Registro de usuarios_final.js"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:56.139344+00:00",
+    "fin_utc": "2026-11-28T02:44:56.190846+00:00",
+    "duracion_s": 0.05151359999945271,
+    "codigo_salida": 0,
+    "esperado": "Sintaxis aceptada, código 0",
+    "conforme": true,
+    "stdout": "js001-referencia-sintaxis.stdout.txt",
+    "stderr": "js001-referencia-sintaxis.stderr.txt"
+  },
+  "js001-original-sintaxis": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.EXE",
+      "--check",
+      "07-reproducibilidad/sesiones/JS-001-QW-NEW-01-01/codigo-original.js"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:56.190881+00:00",
+    "fin_utc": "2026-11-28T02:44:56.244624+00:00",
+    "duracion_s": 0.05375110000022687,
+    "codigo_salida": 0,
+    "esperado": "Sintaxis aceptada, código 0",
+    "conforme": true,
+    "stdout": "js001-original-sintaxis.stdout.txt",
+    "stderr": "js001-original-sintaxis.stderr.txt"
+  },
+  "js003-original-sintaxis": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.EXE",
+      "--check",
+      "03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:56.244658+00:00",
+    "fin_utc": "2026-11-28T02:44:56.296800+00:00",
+    "duracion_s": 0.05215519999910612,
+    "codigo_salida": 0,
+    "esperado": "Sintaxis aceptada, código 0",
+    "conforme": true,
+    "stdout": "js003-original-sintaxis.stdout.txt",
+    "stderr": "js003-original-sintaxis.stderr.txt"
+  },
+  "js001-suite": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.EXE",
+      "--test",
+      "--test-reporter=spec",
+      "07-reproducibilidad/JS-001-final.test.cjs"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:56.296839+00:00",
+    "fin_utc": "2026-11-28T02:44:56.454010+00:00",
+    "duracion_s": 0.1571856000009575,
+    "codigo_salida": 0,
+    "esperado": "16 aprobadas",
+    "conforme": true,
+    "stdout": "js001-suite.stdout.txt",
+    "stderr": "js001-suite.stderr.txt"
+  },
+  "js003-suite": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.EXE",
+      "--test",
+      "--test-reporter=spec",
+      "07-reproducibilidad/JS-003.test.cjs"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:56.454061+00:00",
+    "fin_utc": "2026-11-28T02:44:56.661113+00:00",
+    "duracion_s": 0.20706670000072336,
+    "codigo_salida": 0,
+    "esperado": "Suite completa, incluidos rechazos esperados del original",
+    "conforme": true,
+    "stdout": "js003-suite.stdout.txt",
+    "stderr": "js003-suite.stderr.txt"
+  },
+  "py-original-ast": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+      "-I",
+      "-B",
+      "-c",
+      "import ast; from pathlib import Path; ast.parse(Path('03-codigo-pruebas/Python/03-codigo-prueba.py').read_bytes())"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:56.661154+00:00",
+    "fin_utc": "2026-11-28T02:44:56.816397+00:00",
+    "duracion_s": 0.1552609999998822,
+    "codigo_salida": 1,
+    "esperado": "SyntaxError esperado del original en línea 1, sin ejecutarlo",
+    "conforme": true,
+    "stdout": "py-original-ast.stdout.txt",
+    "stderr": "py-original-ast.stderr.txt"
+  },
+  "py-referencia": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+      "-I",
+      "-B",
+      "07-reproducibilidad/PY-001.test.py",
+      "-v"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:44:56.816453+00:00",
+    "fin_utc": "2026-11-28T02:44:57.197196+00:00",
+    "duracion_s": 0.3807582999997976,
+    "codigo_salida": 0,
+    "esperado": "Nueve pruebas aprobadas; SQLite sintético y dobles incluidos",
+    "conforme": true,
+    "stdout": "py-referencia.stdout.txt",
+    "stderr": "py-referencia.stderr.txt"
+  },
+  "java-original-compilar": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.EXE",
+      "-encoding",
+      "UTF-8",
+      "-Xlint:all",
+      "-d",
+      ".",
+      "JavaHoraActual.java"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\trabajo-java\\original",
+    "inicio_utc": "2026-11-28T02:44:57.200890+00:00",
+    "fin_utc": "2026-11-28T02:44:57.884817+00:00",
+    "duracion_s": 0.6839300999999978,
+    "codigo_salida": 1,
+    "esperado": "Compila con advertencia static",
+    "conforme": false,
+    "stdout": "java-original-compilar.stdout.txt",
+    "stderr": "java-original-compilar.stderr.txt"
+  },
+  "java-historica-compilar": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.EXE",
+      "-encoding",
+      "UTF-8",
+      "-Xlint:all",
+      "-d",
+      ".",
+      "JavaHoraActual.java"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\trabajo-java\\historica",
+    "inicio_utc": "2026-11-28T02:44:57.888822+00:00",
+    "fin_utc": "2026-11-28T02:44:58.415910+00:00",
+    "duracion_s": 0.5270968000004359,
+    "codigo_salida": 1,
+    "esperado": "Fallo de compilación esperado por identificador no resuelto",
+    "conforme": true,
+    "stdout": "java-historica-compilar.stdout.txt",
+    "stderr": "java-historica-compilar.stderr.txt"
+  },
+  "java-estructurada-compilar": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.EXE",
+      "-encoding",
+      "UTF-8",
+      "-Xlint:all",
+      "-d",
+      ".",
+      "JavaHoraActual.java"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\trabajo-java\\estructurada",
+    "inicio_utc": "2026-11-28T02:44:58.419782+00:00",
+    "fin_utc": "2026-11-28T02:44:58.982672+00:00",
+    "duracion_s": 0.56289580000157,
+    "codigo_salida": 1,
+    "esperado": "Compila sin diagnósticos",
+    "conforme": false,
+    "stdout": "java-estructurada-compilar.stdout.txt",
+    "stderr": "java-estructurada-compilar.stderr.txt"
+  },
+  "java-evaluador-compilar": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.EXE",
+      "-encoding",
+      "UTF-8",
+      "-Xlint:all",
+      "-d",
+      ".",
+      "JavaHoraActualEvaluadorOllama.java"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-08vp0d2k\\trabajo-java\\evaluador",
+    "inicio_utc": "2026-11-28T02:44:58.986812+00:00",
+    "fin_utc": "2026-11-28T02:44:59.567842+00:00",
+    "duracion_s": 0.5810273000006418,
+    "codigo_salida": 1,
+    "esperado": "Compila sin diagnósticos",
+    "conforme": false,
+    "stdout": "java-evaluador-compilar.stdout.txt",
+    "stderr": "java-evaluador-compilar.stderr.txt"
+  }
+}

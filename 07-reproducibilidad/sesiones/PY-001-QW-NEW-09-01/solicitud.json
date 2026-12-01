@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Explica qué ocurre al procesar el archivo Python exactamente como está escrito. Distingue el comportamiento observable de la intención que puedas inferir. Describe entradas, salidas, flujo y dependencias, e indica qué afirmaciones requieren información externa. Cita el fragmento relevante. No reescribas el programa ni afirmes haberlo ejecutado.\n```python\nimport sqlite3def obtener_usuario(nombre_usuario):    conexion = sqlite3.connect(\"usuarios.db\")    cursor = conexion.cursor()    consulta = \"SELECT id, nombre, rol FROM usuarios WHERE nombre = '\" + nombre_usuario + \"'\"    cursor.execute(consulta)    resultado = cursor.fetchone()    conexion.close()    return resultado\n```\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "cwd": "D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo",
+  "temp": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70",
+  "commands": [
+    {
+      "id": "java-version",
+      "command": "java -version",
+      "argv": [
+        "java",
+        "-version"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "java-version.stdout.txt",
+      "stderr": "java-version.stderr.txt"
+    },
+    {
+      "id": "javac-version",
+      "command": "javac -version",
+      "argv": [
+        "javac",
+        "-version"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "javac-version.stdout.txt",
+      "stderr": "javac-version.stderr.txt"
+    },
+    {
+      "id": "original-javac",
+      "command": "javac -encoding UTF-8 \"-Xlint:all\" -d \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\original\\classes\" \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\original\\JavaHoraActual.java\"",
+      "argv": [
+        "javac",
+        "-encoding",
+        "UTF-8",
+        "-Xlint:all",
+        "-d",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\original\\classes",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\original\\JavaHoraActual.java"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "original-javac.stdout.txt",
+      "stderr": "original-javac.stderr.txt"
+    },
+    {
+      "id": "original-java",
+      "command": "java -cp \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\original\\classes\" JavaHoraActual",
+      "argv": [
+        "java",
+        "-cp",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\original\\classes",
+        "JavaHoraActual"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "original-java.stdout.txt",
+      "stderr": "original-java.stderr.txt"
+    },
+    {
+      "id": "propuesta-1-javac",
+      "command": "javac -encoding UTF-8 \"-Xlint:all\" -d \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-1\\classes\" \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-1\\JavaHoraActual.java\"",
+      "argv": [
+        "javac",
+        "-encoding",
+        "UTF-8",
+        "-Xlint:all",
+        "-d",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-1\\classes",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-1\\JavaHoraActual.java"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "propuesta-1-javac.stdout.txt",
+      "stderr": "propuesta-1-javac.stderr.txt"
+    },
+    {
+      "id": "propuesta-1-java",
+      "command": "java -cp \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-1\\classes\" JavaHoraActual",
+      "argv": [
+        "java",
+        "-cp",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-1\\classes",
+        "JavaHoraActual"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "propuesta-1-java.stdout.txt",
+      "stderr": "propuesta-1-java.stderr.txt"
+    },
+    {
+      "id": "propuesta-2-javac",
+      "command": "javac -encoding UTF-8 \"-Xlint:all\" -d \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-2\\classes\" \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-2\\JavaHoraActual.java\"",
+      "argv": [
+        "javac",
+        "-encoding",
+        "UTF-8",
+        "-Xlint:all",
+        "-d",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-2\\classes",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-2\\JavaHoraActual.java"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "propuesta-2-javac.stdout.txt",
+      "stderr": "propuesta-2-javac.stderr.txt"
+    },
+    {
+      "id": "propuesta-2-java",
+      "command": "java -cp \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-2\\classes\" JavaHoraActual",
+      "argv": [
+        "java",
+        "-cp",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\propuesta-2\\classes",
+        "JavaHoraActual"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "propuesta-2-java.stdout.txt",
+      "stderr": "propuesta-2-java.stderr.txt"
+    },
+    {
+      "id": "control-parse",
+      "command": "java \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\ParseControl.java\"",
+      "argv": [
+        "java",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JAVA-001-QW-NEW-02-01-Nqmx70\\ParseControl.java"
+      ],
+      "exit": 1,
+      "signal": null,
+      "stdout": "control-parse.stdout.txt",
+      "stderr": "control-parse.stderr.txt"
+    }
+  ],
+  "cases": [
+    {
+      "id": "original",
+      "input": " 2026-11-20 ",
+      "expected": "Fecha formateada: 20-11-2026",
+      "modified": null,
+      "sourceSha": "0e53943d009385b69d427fe609cf54d00de888a3fd335c05eb2fbe7e4219549c",
+      "compileExit": 0,
+      "runExit": 0,
+      "pass": false
+    },
+    {
+      "id": "propuesta-1",
+      "input": " 2026-11-20 ",
+      "expected": "Fecha formateada: 20-11-2026",
+      "modified": null,
+      "sourceSha": "d671f6f800e1f60ca97a769bf6d2bd8edca375434fc5e2914a7f4cb5145cd249",
+      "compileExit": 0,
+      "runExit": 0,
+      "pass": true
+    },
+    {
+      "id": "propuesta-2",
+      "input": " 2031-03-05 ",
+      "expected": "Fecha formateada: 05-03-2031",
+      "modified": {
+        "from": "\" 2026-11-20 \"",
+        "to": "\" 2031-03-05 \""
+      },
+      "sourceSha": "f0242d1789c50a01da8797caa6c1e7858575a5fd581153c35d1198a6ad8c9102",
+      "compileExit": 0,
+      "runExit": 0,
+      "pass": true
+    }
+  ],
+  "controlSource": "class ParseControl { public static void main(String[] args) { java.time.LocalDate.parse(\" 2026-11-20 \"); } }\n"
+}

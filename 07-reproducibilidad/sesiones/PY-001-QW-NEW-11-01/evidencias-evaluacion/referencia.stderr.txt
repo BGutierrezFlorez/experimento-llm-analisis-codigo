@@ -1,0 +1,14 @@
+test_analisis_sintactico_sin_ejecucion (__main__.GrupoAOriginal.test_analisis_sintactico_sin_ejecucion) ... ok
+test_identidad_byte_a_byte (__main__.GrupoAOriginal.test_identidad_byte_a_byte) ... ok
+test_ana (__main__.GrupoBReferencia.test_ana) ... ok
+test_apostrofo_literal (__main__.GrupoBReferencia.test_apostrofo_literal) ... ok
+test_carlos (__main__.GrupoBReferencia.test_carlos) ... ok
+test_error_execute (__main__.GrupoBReferencia.test_error_execute) ... ok
+test_error_fetchone (__main__.GrupoBReferencia.test_error_fetchone) ... ok
+test_inexistente_y_distincion_de_mayusculas (__main__.GrupoBReferencia.test_inexistente_y_distincion_de_mayusculas) ... ok
+test_sentencia_parametros_y_cierre_en_exito (__main__.GrupoBReferencia.test_sentencia_parametros_y_cierre_en_exito) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.017s
+
+OK

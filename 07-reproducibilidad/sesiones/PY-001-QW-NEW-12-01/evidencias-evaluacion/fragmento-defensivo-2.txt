@@ -1,0 +1,8 @@
+    # Código corregido con gestión de recursos
+    with sqlite3.connect("usuarios.db") as conexion:
+        cursor = conexion.cursor()
+        consulta = "SELECT id, nombre, rol FROM usuarios WHERE nombre = ?"
+        cursor.execute(consulta, (nombre_usuario,))
+        resultado = cursor.fetchone()
+    # La conexión se cierra automáticamente aquí
+    return resultado

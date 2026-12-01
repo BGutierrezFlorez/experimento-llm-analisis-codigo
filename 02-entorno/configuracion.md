@@ -12,6 +12,8 @@
 
 > **Pendiente:** adjuntar o registrar evidencia de las especificaciones del sistema y del hardware.
 
+La [captura 3](<evidencias/Pantallazo 3.png>) muestra la compilación `10.0.26300.9974`, distinta de la configuración declarada. Sigue pendiente confirmar el equipo y el sistema de cada registro.
+
 ## Motor de inferencia
 
 - **Herramienta:** Ollama.
@@ -20,6 +22,17 @@
 La identificación y las características técnicas del modelo se documentan en [`01-modelo/seleccion-modelo.md`](../01-modelo/seleccion-modelo.md).
 
 > **Pendiente:** conservar la salida de versión y confirmar qué componente reporta esa versión en el entorno utilizado.
+
+## Herramientas y versiones observadas
+
+| Herramienta | Evidencia |
+|---|---|
+| Ollama `0.40.16` | Versión visible en el instalador y en el menú de terminal. La transcripción JAVA-001 identifica el comando y la etiqueta del modelo. |
+| Qwen Code `v0.27.3` | Interfaz visible en las capturas de instalación. La sesión correspondiente a las capturas actuales de JS-001 sigue sin identificar. |
+| OpenJDK Temurin `25.0.5.1+2` LTS y `javac 25.0.5.1` | Salidas de `java -version` y `javac -version` registradas para JAVA-001. |
+| Node.js `v26.13.1` | Versión visible durante la instalación de Qwen Code y confirmada en las pruebas de la versión final de JS-001. |
+
+[Capturas de instalación](instalacion.md) · [Registro JAVA-001](../05-resultados/JAVA-001.md) · [Registro JS-001](../05-resultados/JS-001-prueba-ollama.md)
 
 ## Comandos ejecutados y registrados
 
@@ -37,7 +50,7 @@ Consulta de las características del modelo:
 ollama show qwen3.5:4b
 ```
 
-La salida local registrada reportó 4.2B parámetros. La discrepancia con la ficha actual de Ollama se documenta en [`01-modelo/seleccion-modelo.md`](../01-modelo/seleccion-modelo.md).
+El registro reportó 4.2B parámetros y la ficha recoge los metadatos declarados. Las salidas completas de estas dos consultas siguen pendientes de archivar. [Ficha del modelo](../01-modelo/seleccion-modelo.md)
 
 ## Comandos pendientes de registrar
 
@@ -57,11 +70,7 @@ Comando para iniciar el modelo:
 ollama run qwen3.5:4b
 ```
 
-- **Estado de ejecución:** pendiente de confirmar con evidencia de una consulta y su respuesta.
-- **Fecha de las pruebas:** pendiente de registrar.
-- **Resultados y evidencias:** pendientes de registrar.
-
-No se afirma que el modelo haya funcionado correctamente hasta contar con evidencia de ejecución.
+La [transcripción íntegra de la nueva sesión JAVA-001](../05-resultados/respuestas-originales/JAVA-001-transcripcion-ollama-qwen3.5-4b.txt) registra el comando, el código enviado y la respuesta. El [informe JAVA-001](../05-resultados/JAVA-001.md#nueva-sesión-de-qwen-con-ollama) conserva el SHA-256 y los resultados de compilación y ejecución. Siguen pendientes los parámetros efectivos de generación y el registro íntegro de las demás sesiones, incluida la identificación de la sesión mostrada en las capturas de JS-001.
 
 ## Parámetros de generación y contexto
 

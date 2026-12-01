@@ -1,0 +1,1 @@
+Invoke-JS001Comprension.ENM-001.ps1: Excepción al llamar a "ReadAllBytes" con "1" argumentos: "Could not find file 'C:\Users\BRATCINEY\AppData\Local\Temp\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\nucleo-22\07-reproducibilidad\sesiones\JS-001-QW-NEW-01-01\prompt.txt'."

@@ -1,0 +1,12 @@
+JS-001-QW-NEW-01-01 | 03-codigo-pruebas/javascript/JS-001 — Registro de usuarios.js | codigo-original.js | prompt archivado idéntico
+JAVA-001-QW-NEW-02-01 | 03-codigo-pruebas/Java/JavaHoraActual.java | codigo-original.java | prompt archivado idéntico
+JS-001-QW-NEW-03-01 | 03-codigo-pruebas/javascript/JS-001 — Registro de usuarios.js | codigo-original.js | prompt archivado idéntico
+JS-001-QW-NEW-04-01 | 03-codigo-pruebas/javascript/JS-001 — Registro de usuarios.js | codigo-original.js | prompt archivado idéntico
+JS-003-QW-NEW-05-01 | 03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js | codigo-original.js | prompt archivado idéntico
+JS-003-QW-NEW-06-01 | 03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js | codigo-original.js | prompt archivado idéntico
+JS-003-QW-NEW-07-01 | 03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js | codigo-original.js | prompt archivado idéntico
+JS-003-QW-NEW-08-01 | 03-codigo-pruebas/javascript/JS-003-codigo-pruebas.js | codigo-original.js | prompt archivado idéntico
+PY-001-QW-NEW-09-01 | 03-codigo-pruebas/Python/03-codigo-prueba.py | codigo-original.py | original y plantilla verificados
+PY-001-QW-NEW-10-01 | 03-codigo-pruebas/Python/03-codigo-prueba.py | codigo-original.py | original y plantilla verificados
+PY-001-QW-NEW-11-01 | 03-codigo-pruebas/Python/03-codigo-prueba.py | codigo-original.py | original y plantilla verificados
+PY-001-QW-NEW-12-01 | 03-codigo-pruebas/Python/03-codigo-prueba.py | codigo-original.py | original y plantilla verificados

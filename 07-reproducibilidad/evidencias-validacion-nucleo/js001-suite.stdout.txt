@@ -1,0 +1,26 @@
+Usuario registrado: { nombre: 'Carlos', edad: 20, correo: 'carlos@email.com' }
+Usuario registrado: { nombre: 'Carlos', edad: 18, correo: 'carlos@email.com' }
+✔ usuario válido de 20 años y espacios exteriores (2.7618ms)
+✔ acepta el límite de 18 años (0.2734ms)
+✔ nombre vacío (0.3431ms)
+✔ nombre con espacios (0.1045ms)
+✔ edad 17 (0.0986ms)
+✔ edad Infinity (0.0756ms)
+✔ edad NaN (0.0912ms)
+✔ edad como texto (0.0727ms)
+✔ edad decimal (0.1079ms)
+✔ correo inválido (0.1325ms)
+✔ nombre null (0.1058ms)
+✔ nombre undefined (0.0753ms)
+✔ edad null (0.0536ms)
+✔ edad undefined (0.0531ms)
+✔ correo null (0.0549ms)
+✔ correo undefined (0.0766ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 75.7647

@@ -1,0 +1,22 @@
+▶ Cuerpos JSON: original y variante minima del evaluador
+  ✔ original: objeto JSON vacio (2.884ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ✔ variante minima: objeto JSON vacio (2.7227ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+  ✔ original: JSON null (1.8158ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ✔ variante minima: JSON null (2.1133ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+✔ Cuerpos JSON: original y variante minima del evaluador (10.5911ms)
+ℹ tests 4
+ℹ suites 1
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 102.4441

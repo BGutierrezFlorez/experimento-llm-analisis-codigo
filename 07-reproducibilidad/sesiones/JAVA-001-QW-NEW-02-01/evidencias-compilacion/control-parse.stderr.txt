@@ -1,0 +1,6 @@
+Exception in thread "main" java.time.format.DateTimeParseException: Text ' 2026-11-20 ' could not be parsed at index 0
+	at java.base/java.time.format.DateTimeFormatter.parseResolved0(DateTimeFormatter.java:2108)
+	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:2010)
+	at java.base/java.time.LocalDate.parse(LocalDate.java:437)
+	at java.base/java.time.LocalDate.parse(LocalDate.java:422)
+	at ParseControl.main(ParseControl.java:1)

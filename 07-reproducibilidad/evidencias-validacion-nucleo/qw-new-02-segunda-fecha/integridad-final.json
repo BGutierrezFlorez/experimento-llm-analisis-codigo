@@ -1,0 +1,12 @@
+{
+    "manifiestos_originales":  30,
+    "entradas_originales":  266,
+    "entradas_validacion_previa":  62,
+    "huellas_base":  324,
+    "sesiones":  12,
+    "registros_csv":  18,
+    "sha256_propuesta":  "d671f6f800e1f60ca97a769bf6d2bd8edca375434fc5e2914a7f4cb5145cd249",
+    "archivos_preparados":  [
+
+                            ]
+}

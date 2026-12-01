@@ -1,0 +1,19 @@
+{
+  "inicio_utc": "2026-11-28T01:46:20.2330671+00:00",
+  "fin_utc": "2026-11-28T01:50:23.7659197+00:00",
+  "inicio_bogota": "2026-11-27T20:46:20.2330671-05:00",
+  "fin_bogota": "2026-11-27T20:50:23.7659197-05:00",
+  "transcurrido_s": 243.5328526,
+  "duraciones_unidad": "ns",
+  "total_duration": 243300344500,
+  "load_duration": 18497494700,
+  "prompt_eval_count": 171,
+  "prompt_eval_duration": 2341814000,
+  "eval_count": 1218,
+  "eval_duration": 222448870000,
+  "entrada_tokens_s": 73.02031672882646,
+  "generacion_tokens_s": 5.475415541557932,
+  "ollama": "0.40.19",
+  "grupo": "B",
+  "enmienda": "ENM-001"
+}

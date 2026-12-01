@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Objetivo: explicar el comportamiento observable del programa en Node.js.\r\nInstrucciones: describe las entradas y el orden de las condiciones. Traza la llamada incluida, un nombre vacío con edad 20 y un nombre no vacío con edad 17. Indica ramas, argumentos de console.log y valores devueltos; distingue la impresión de la devolución.\r\nFormato: pasos del flujo, tabla de trazas y límites del análisis.\r\nCriterios: orden de ramas, mensajes, argumentos, retornos y fidelidad al código.\r\nRestricciones: no ejecutes ni corrijas el código; no supongas validaciones ni un formato de consola universal.\r\n```javascript\r\n\r\nfunction registrarUsuario(nombre, edad, correo) {\r\n    if (nombre === \"\") {\r\n        console.log(\"El nombre es obligatorio\");\r\n        return;\r\n    }\r\n\r\n    if (edad < 18) {\r\n        console.log(\"El usuario debe ser mayor de edad\");\r\n        return;\r\n    }\r\n\r\n    const usuario = {\r\n        nombre: nombre,\r\n        edad: edad,\r\n        correo: correo\r\n    };\r\n\r\n    console.log(\"Usuario registrado:\", usuario);\r\n    return usuario;\r\n}\r\n\r\nregistrarUsuario(\"Carlos\", 20, \"carlos@email.com\");\r\n\r\n```\r\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

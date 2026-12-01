@@ -1,0 +1,24 @@
+{
+  "confirmada": {
+    "transaccion_finalizada": true,
+    "visible_desde_otra_conexion": [
+      [
+        "confirmada"
+      ]
+    ],
+    "sigue_abierta": true,
+    "excepcion_propagada": false,
+    "cierre_explicito_del_arnes_verificado": true
+  },
+  "revertida": {
+    "transaccion_finalizada": true,
+    "visible_desde_otra_conexion": [
+      [
+        "confirmada"
+      ]
+    ],
+    "sigue_abierta": true,
+    "excepcion_propagada": true,
+    "cierre_explicito_del_arnes_verificado": true
+  }
+}

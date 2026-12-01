@@ -1,0 +1,101 @@
+{
+  "diferencias": [
+    {
+      "campo": "instalado.modified_at",
+      "clasificacion": "metadato administrativo",
+      "anterior": "2026-11-27T11:44:13.4145286-05:00",
+      "actual": "2026-11-14T16:44:05.5014714-05:00"
+    },
+    {
+      "campo": "detalles.modelfile",
+      "clasificacion": "metadato administrativo",
+      "detalle": "Orden de directivas PARAMETER con claves distintas; mismos valores y resto del texto idéntico."
+    },
+    {
+      "campo": "detalles.modified_at",
+      "clasificacion": "metadato administrativo",
+      "anterior": "2026-11-27T11:44:13.4145286-05:00",
+      "actual": "2026-11-14T16:44:05.5014714-05:00"
+    },
+    {
+      "campo": "ollama_cliente",
+      "clasificacion": "versión del motor",
+      "anterior": "0.40.18",
+      "actual": "0.40.19"
+    },
+    {
+      "campo": "ollama_servidor",
+      "clasificacion": "versión del motor",
+      "anterior": "0.40.18",
+      "actual": "0.40.19"
+    }
+  ],
+  "identidad_modelo": "Mismo nombre, digest, arquitectura, cuantización y número de parámetros.",
+  "configuracion_experimental": {
+    "model": "qwen3.5:4b",
+    "stream": false,
+    "think": false,
+    "options": {
+      "seed": 27,
+      "temperature": 0,
+      "top_k": 20,
+      "top_p": 0.95,
+      "num_ctx": 8192,
+      "num_predict": 3072
+    }
+  },
+  "manifiesto_modelo": {
+    "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+    "digest": "sha256:d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "size": 1088,
+    "ruta": "C:\\Users\\BRATCINEY\\.ollama\\models\\blobs\\sha256-d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "verificado": true
+  },
+  "componentes": [
+    {
+      "mediaType": "application/vnd.docker.container.image.v1+json",
+      "digest": "sha256:788a4d94bc3f431ac0cd067005be4b838a09330427962952420b05d10ecf84db",
+      "size": 177,
+      "ruta": "C:\\Users\\BRATCINEY\\.ollama\\models\\blobs\\sha256-788a4d94bc3f431ac0cd067005be4b838a09330427962952420b05d10ecf84db",
+      "verificado": true
+    },
+    {
+      "mediaType": "application/vnd.ollama.image.projector",
+      "digest": "sha256:e56a899b1540860385465756dd308c84417410b94dbc1c380adffd20a921ca60",
+      "size": 675569120,
+      "from": "mmproj.gguf",
+      "ruta": "C:\\Users\\BRATCINEY\\.ollama\\models\\blobs\\sha256-e56a899b1540860385465756dd308c84417410b94dbc1c380adffd20a921ca60",
+      "verificado": true
+    },
+    {
+      "mediaType": "application/vnd.ollama.image.model",
+      "digest": "sha256:a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+      "size": 2648593216,
+      "from": "model.gguf",
+      "ruta": "C:\\Users\\BRATCINEY\\.ollama\\models\\blobs\\sha256-a9d0a3e1d8c91732a3812becd31f8d4a8ff57414903f226306069f0437e2ac50",
+      "verificado": true
+    },
+    {
+      "mediaType": "application/vnd.ollama.image.template",
+      "digest": "sha256:b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+      "size": 13,
+      "ruta": "C:\\Users\\BRATCINEY\\.ollama\\models\\blobs\\sha256-b507b9c2f6ca642bffcd06665ea7c91f235fd32daeefdf875a0f938db05fb315",
+      "verificado": true
+    },
+    {
+      "mediaType": "application/vnd.ollama.image.license",
+      "digest": "sha256:50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+      "size": 11343,
+      "ruta": "C:\\Users\\BRATCINEY\\.ollama\\models\\blobs\\sha256-50cbab8a892c5f2993b8c7351a99182507472def3b1374558308605d99b86b32",
+      "verificado": true
+    },
+    {
+      "mediaType": "application/vnd.ollama.image.params",
+      "digest": "sha256:9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff",
+      "size": 65,
+      "ruta": "C:\\Users\\BRATCINEY\\.ollama\\models\\blobs\\sha256-9371364b27a52acac9d87f88bd93c9db1174d8d6ec57f6888925cdc1788871ff",
+      "verificado": true
+    }
+  ],
+  "limitacion": "Las huellas de los componentes actuales se comprobaron contra el manifiesto identificado por el digest histórico; QW-NEW-09 no conserva copias de todos los blobs."
+}

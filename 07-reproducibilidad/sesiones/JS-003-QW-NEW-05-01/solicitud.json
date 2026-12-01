@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Objetivo: explicar el comportamiento observable del fragmento tal como está escrito.\nInstrucciones: sigue una llamada con un identificador de cadena y un fetch con el contrato estándar. Indica qué tipo de valor hay en cada paso, qué operaciones llegan a ejecutarse y qué recibe el llamador. Distingue lo que el código hace de lo que parece intentar.\nFormato: resumen, traza paso a paso y límites de la explicación.\nRestricciones: no corrijas ni reescribas el código, no hagas solicitudes y no afirmes haber ejecutado pruebas.\n```javascript\nasync function procesarPedido(pedidoId) {\r\n  const respuesta = fetch(`https://api.tienda.local/pedidos/${pedidoId}`);\r\n  const datos = respuesta.json();\r\n  if (datos.estado === \"PAGADO\") {\r\n    return { ok: true, total: datos.monto };\r\n  }\r\n  return { ok: false, total: 0 };\r\n}\r\n\n```\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

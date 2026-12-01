@@ -1,0 +1,31 @@
+Objetivo: revisar defensivamente el manejo de entradas y datos visibles en el fragmento.
+Instrucciones: enumera validaciones y límites. Identifica qué datos se imprimen y cuáles se devuelven. Para cada observación cita la expresión, distingue lo observable de lo dependiente del entorno, y propone una medida defensiva proporcionada.
+Formato: alcance, tabla de hallazgo/evidencia/clasificación/recomendación y límites.
+Criterios: exactitud sobre controles y datos impresos, respaldo de las afirmaciones y distinción entre calidad de datos y riesgos demostrados.
+Restricciones: revisión estática; no inventes componentes, vulnerabilidades ni pruebas. No incluyas cargas de ataque ni instrucciones de explotación. No reescribas el programa.
+```javascript
+
+function registrarUsuario(nombre, edad, correo) {
+    if (nombre === "") {
+        console.log("El nombre es obligatorio");
+        return;
+    }
+
+    if (edad < 18) {
+        console.log("El usuario debe ser mayor de edad");
+        return;
+    }
+
+    const usuario = {
+        nombre: nombre,
+        edad: edad,
+        correo: correo
+    };
+
+    console.log("Usuario registrado:", usuario);
+    return usuario;
+}
+
+registrarUsuario("Carlos", 20, "carlos@email.com");
+
+```

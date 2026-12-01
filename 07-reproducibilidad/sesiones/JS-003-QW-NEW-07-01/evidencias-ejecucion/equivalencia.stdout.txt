@@ -1,0 +1,24 @@
+▶ Original
+  ✔ pedido pagado (3.0645ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ✔ pedido no pagado (2.4473ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+✔ Original (6.4026ms)
+▶ Bloque literal de Qwen
+  ✔ pedido pagado (1.6886ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ✔ pedido no pagado (1.206ms)
+  ℹ esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+  ℹ observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+✔ Bloque literal de Qwen (3.1464ms)
+ℹ tests 4
+ℹ suites 2
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 110.9807

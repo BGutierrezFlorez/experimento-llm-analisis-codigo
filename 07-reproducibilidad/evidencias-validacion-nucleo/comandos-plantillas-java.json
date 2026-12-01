@@ -1,0 +1,171 @@
+{
+  "version-pwsh": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.EXE",
+      "-NoProfile",
+      "-Command",
+      "$PSVersionTable.PSVersion.ToString()"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:46:25.481605+00:00",
+    "fin_utc": "2026-11-28T02:46:25.834633+00:00",
+    "duracion_s": 0.3530298000005132,
+    "codigo_salida": 0,
+    "esperado": "PowerShell 7",
+    "conforme": true,
+    "stdout": "version-pwsh.stdout.txt",
+    "stderr": "version-pwsh.stderr.txt"
+  },
+  "plantillas-nucleo-22": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.EXE",
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "./07-reproducibilidad/Invoke-JS001Comprension.ENM-001.ps1",
+      "-VerifyTemplates"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\nucleo-22",
+    "inicio_utc": "2026-11-28T02:46:25.834671+00:00",
+    "fin_utc": "2026-11-28T02:46:26.592436+00:00",
+    "duracion_s": 0.7577792000010959,
+    "codigo_salida": 1,
+    "esperado": "Bloqueo conocido: falta el primer prompt archivado de los nueve que exige el verificador",
+    "conforme": true,
+    "stdout": "plantillas-nucleo-22.stdout.txt",
+    "stderr": "plantillas-nucleo-22.stderr.txt"
+  },
+  "plantillas-copia-31": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.EXE",
+      "-NoProfile",
+      "-NonInteractive",
+      "-File",
+      "./07-reproducibilidad/Invoke-JS001Comprension.ENM-001.ps1",
+      "-VerifyTemplates"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\plantillas-31",
+    "inicio_utc": "2026-11-28T02:46:26.592473+00:00",
+    "fin_utc": "2026-11-28T02:46:27.089748+00:00",
+    "duracion_s": 0.49728810000124213,
+    "codigo_salida": 0,
+    "esperado": "Doce plantillas verificadas y nueve prompts cotejados",
+    "conforme": true,
+    "stdout": "plantillas-copia-31.stdout.txt",
+    "stderr": "plantillas-copia-31.stderr.txt"
+  },
+  "java-original-reintento": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.EXE",
+      "-encoding",
+      "UTF-8",
+      "-Xlint:all",
+      "-d",
+      ".",
+      "JavaHoraActual.java"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\trabajo-java\\original",
+    "inicio_utc": "2026-11-28T02:46:27.091769+00:00",
+    "fin_utc": "2026-11-28T02:46:27.707632+00:00",
+    "duracion_s": 0.6158722000000125,
+    "codigo_salida": 0,
+    "esperado": "Compila con advertencia static",
+    "conforme": true,
+    "stdout": "java-original-reintento.stdout.txt",
+    "stderr": "java-original-reintento.stderr.txt"
+  },
+  "java-original-ejecutar": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\java.EXE",
+      "-Dstdout.encoding=UTF-8",
+      "-cp",
+      ".",
+      "JavaHoraActual"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\trabajo-java\\original",
+    "inicio_utc": "2026-11-28T02:46:27.707672+00:00",
+    "fin_utc": "2026-11-28T02:46:27.842104+00:00",
+    "duracion_s": 0.13444200000049022,
+    "codigo_salida": 0,
+    "esperado": "Descripcion del formateador",
+    "conforme": true,
+    "stdout": "java-original-ejecutar.stdout.txt",
+    "stderr": "java-original-ejecutar.stderr.txt"
+  },
+  "java-estructurada-reintento": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.EXE",
+      "-encoding",
+      "UTF-8",
+      "-Xlint:all",
+      "-d",
+      ".",
+      "JavaHoraActual.java"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\trabajo-java\\estructurada",
+    "inicio_utc": "2026-11-28T02:46:27.842142+00:00",
+    "fin_utc": "2026-11-28T02:46:28.388985+00:00",
+    "duracion_s": 0.5468529999998282,
+    "codigo_salida": 0,
+    "esperado": "Compila sin diagnosticos",
+    "conforme": true,
+    "stdout": "java-estructurada-reintento.stdout.txt",
+    "stderr": "java-estructurada-reintento.stderr.txt"
+  },
+  "java-estructurada-ejecutar": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\java.EXE",
+      "-Dstdout.encoding=UTF-8",
+      "-cp",
+      ".",
+      "JavaHoraActual"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\trabajo-java\\estructurada",
+    "inicio_utc": "2026-11-28T02:46:28.389018+00:00",
+    "fin_utc": "2026-11-28T02:46:28.490231+00:00",
+    "duracion_s": 0.1012233000001288,
+    "codigo_salida": 0,
+    "esperado": "Fecha fija 20-11-2026; el evaluador tambien imprime la fecha variable",
+    "conforme": true,
+    "stdout": "java-estructurada-ejecutar.stdout.txt",
+    "stderr": "java-estructurada-ejecutar.stderr.txt"
+  },
+  "java-evaluador-reintento": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\javac.EXE",
+      "-encoding",
+      "UTF-8",
+      "-Xlint:all",
+      "-d",
+      ".",
+      "JavaHoraActualEvaluadorOllama.java"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\trabajo-java\\evaluador",
+    "inicio_utc": "2026-11-28T02:46:28.490264+00:00",
+    "fin_utc": "2026-11-28T02:46:29.025552+00:00",
+    "duracion_s": 0.5353058999990026,
+    "codigo_salida": 0,
+    "esperado": "Compila sin diagnosticos",
+    "conforme": true,
+    "stdout": "java-evaluador-reintento.stdout.txt",
+    "stderr": "java-evaluador-reintento.stderr.txt"
+  },
+  "java-evaluador-ejecutar": {
+    "argv": [
+      "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.10002-hotspot\\bin\\java.EXE",
+      "-Dstdout.encoding=UTF-8",
+      "-cp",
+      ".",
+      "JavaHoraActualEvaluadorOllama"
+    ],
+    "cwd": "C:\\Users\\BRATCINEY\\AppData\\Local\\Temp\\nucleo-qw-qa-portable-28414c3b45314a86856817c0cfb01d37\\trabajo-java\\evaluador",
+    "inicio_utc": "2026-11-28T02:46:29.025602+00:00",
+    "fin_utc": "2026-11-28T02:46:29.155093+00:00",
+    "duracion_s": 0.1295055999999022,
+    "codigo_salida": 0,
+    "esperado": "Fecha fija 20-11-2026; el evaluador tambien imprime la fecha variable",
+    "conforme": true,
+    "stdout": "java-evaluador-ejecutar.stdout.txt",
+    "stderr": "java-evaluador-ejecutar.stderr.txt"
+  }
+}

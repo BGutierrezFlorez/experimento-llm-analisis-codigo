@@ -1,0 +1,6 @@
+JavaHoraActual.java:22: error: cannot find symbol
+        String formateStringFija = fechaEspecifica.format(formatter); // Si quisieras el 20 de Noviembre del 26
+                                   ^
+  symbol:   variable fechaEspecifica
+  location: class JavaHoraActual
+1 error

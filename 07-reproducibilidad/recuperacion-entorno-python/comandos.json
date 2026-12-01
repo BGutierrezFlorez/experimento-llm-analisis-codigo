@@ -1,0 +1,73 @@
+{
+  "usuario": {
+    "comando_reportado": "python -I -B .\\07-reproducibilidad\\PY-001.test.py -v",
+    "aprobadas": 9,
+    "fallidas": 0,
+    "duracion_segundos": 0.137,
+    "resultado": "OK"
+  },
+  "codex": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+      "-I",
+      "-B",
+      "07-reproducibilidad\\PY-001.test.py",
+      "-v"
+    ],
+    "cwd": "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo",
+    "inicio_utc": "2026-11-28T00:25:50.723940+00:00",
+    "entorno": {
+      "python": "3.15.2",
+      "sqlite": "3.53.4",
+      "arquitectura": "AMD64",
+      "interprete": "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+      "proyecto": "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo"
+    },
+    "arnes_sha256": "079dd4ab99594419ef168c9f29fdb6dfd6b9ab843f43d446f2fab5abfd0a03f7",
+    "codigo_salida": 0,
+    "duracion_proceso_segundos": 0.3767311999999947,
+    "duracion_unittest_segundos": 0.005,
+    "stdout": "pruebas.stdout.txt",
+    "stderr": "pruebas.stderr.txt",
+    "pruebas": [
+      {
+        "prueba": "test_analisis_sintactico_sin_ejecucion (__main__.GrupoAOriginal.test_analisis_sintactico_sin_ejecucion)",
+        "resultado": "ok"
+      },
+      {
+        "prueba": "test_identidad_byte_a_byte (__main__.GrupoAOriginal.test_identidad_byte_a_byte)",
+        "resultado": "ok"
+      },
+      {
+        "prueba": "test_ana (__main__.GrupoBReferencia.test_ana)",
+        "resultado": "ok"
+      },
+      {
+        "prueba": "test_apostrofo_literal (__main__.GrupoBReferencia.test_apostrofo_literal)",
+        "resultado": "ok"
+      },
+      {
+        "prueba": "test_carlos (__main__.GrupoBReferencia.test_carlos)",
+        "resultado": "ok"
+      },
+      {
+        "prueba": "test_error_execute (__main__.GrupoBReferencia.test_error_execute)",
+        "resultado": "ok"
+      },
+      {
+        "prueba": "test_error_fetchone (__main__.GrupoBReferencia.test_error_fetchone)",
+        "resultado": "ok"
+      },
+      {
+        "prueba": "test_inexistente_y_distincion_de_mayusculas (__main__.GrupoBReferencia.test_inexistente_y_distincion_de_mayusculas)",
+        "resultado": "ok"
+      },
+      {
+        "prueba": "test_sentencia_parametros_y_cierre_en_exito (__main__.GrupoBReferencia.test_sentencia_parametros_y_cierre_en_exito)",
+        "resultado": "ok"
+      }
+    ],
+    "aprobadas": 9,
+    "fallidas": 0
+  }
+}

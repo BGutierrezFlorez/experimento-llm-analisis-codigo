@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Objetivo: determinar si el fragmento puede simplificarse sin cambiar su comportamiento observable actual.\nInstrucciones: recomienda conservar el código o justifica hasta dos cambios equivalentes. Si propones cambios, explica cómo conservan las llamadas externas, su orden y los valores o rechazos observables. Si una mejora corrige un defecto y por tanto cambia el comportamiento, descríbela por separado como corrección funcional, no como optimización equivalente.\nFormato: decisión, tabla de justificación y equivalencia, bloque JavaScript solo si procede y comprobaciones con fetch simulado.\nRestricciones: no añadas dependencias ni reglas de negocio. No afirmes mejoras de rendimiento sin medición. No hagas solicitudes reales ni afirmes haber ejecutado pruebas.\n```javascript\nasync function procesarPedido(pedidoId) {\r\n  const respuesta = fetch(`https://api.tienda.local/pedidos/${pedidoId}`);\r\n  const datos = respuesta.json();\r\n  if (datos.estado === \"PAGADO\") {\r\n    return { ok: true, total: datos.monto };\r\n  }\r\n  return { ok: false, total: 0 };\r\n}\r\n\n```\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

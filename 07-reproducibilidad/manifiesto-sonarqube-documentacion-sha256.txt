@@ -1,0 +1,10 @@
+b04b40b92726b3c07e3a235bc04dc2a3c2eef3e5da22caeef92bf09261368d39  ../06-analisis/conclusiones.md
+bb385abfdc054055844d2e6f05368d5aa1c31491a3d5d08ba51d856c7c0d0f70  ../06-analisis/limitaciones.md
+9fb2f61e8c3963d259d98540a30af98d03f1f3d404f6bb298845cbe1179003bc  ../06-analisis/relacion-llm-sonarqube.md
+cb17ff8cb550f3b761cb1f1509c3e77f129f190e9b7136c08e449b3cd3502812  ../06-analisis/resultados-comparativos.md
+f67f6bae7bc0fb128d0bd73153c54e2e0cae643a7ac069d59cc4f2a48af45b03  ../06-analisis/resultados-sonarqube-lukas.md
+ddf77cdc86ea203bcebf24b728de30e8e3529c2a06ae215d8735ad2b25985c23  ../07-reproducibilidad/auditoria-privacidad-distribucion.md
+ce91abd8d9884e9ea86895cdb901320622163dff2baae37be576ef4d985559ae  ../07-reproducibilidad/cierre-tecnico-proyecto.md
+e3e5282d85eb3dc90c4cb39501e3ac6a5c13d95c366adb1795f5b83383cc0993  ../07-reproducibilidad/cumplimiento-issue-27.md
+9636ee9c5c655e749f9ec4e6a54c09cddab8571ff2a97f4456121839cf2c690b  ../07-reproducibilidad/plan-paquete-entrega.md
+480b33f753ae7e9d91533b1e24b5bbb24d73903abe4fc9b98dca2701dc65c22e  ../README.md

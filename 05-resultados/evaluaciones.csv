@@ -1,7 +1,19 @@
-caso_id,modelo,ollama_version,tipo_evaluacion,criterio,puntuacion,maximo
-JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Comprensión,4,5
-JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Detección de errores,3,5
-JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Explicación de tipos,3,5
-JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,parse() y format(),2,5
-JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Casos de prueba,4,5
-JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Refactorización,1,5
+caso_id,modelo,ollama_version,tipo_evaluacion,criterio,puntuacion,maximo,sesion_id,categoria,referencia
+JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Comprensión,4,5,,,JAVA-001.md#evaluación-humana-orientativa
+JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Detección de errores,3,5,,,JAVA-001.md#evaluación-humana-orientativa
+JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Explicación de tipos,3,5,,,JAVA-001.md#evaluación-humana-orientativa
+JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,parse() y format(),2,5,,,JAVA-001.md#evaluación-humana-orientativa
+JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Casos de prueba,4,5,,,JAVA-001.md#evaluación-humana-orientativa
+JAVA-001,qwen3.5:4b,0.40.16,human_orientativa,Refactorización,1,5,,,JAVA-001.md#evaluación-humana-orientativa
+JS-001,qwen3.5:4b,0.40.18,rubrica_documentada,Comprensión,3,6,JS-001-QW-NEW-01-01,Comprensión,../07-reproducibilidad/sesiones/JS-001-QW-NEW-01-01/evaluacion.md
+JAVA-001,qwen3.5:4b,0.40.18,rubrica_documentada,Detección de errores,3,5,JAVA-001-QW-NEW-02-01,Detección de errores,../07-reproducibilidad/sesiones/JAVA-001-QW-NEW-02-01/evaluacion.md
+JS-001,qwen3.5:4b,0.40.18,cualitativa,Optimización,,,JS-001-QW-NEW-03-01,Optimización,../07-reproducibilidad/sesiones/JS-001-QW-NEW-03-01/evaluacion.md
+JS-001,qwen3.5:4b,0.40.18,cualitativa,Seguridad,,,JS-001-QW-NEW-04-01,Seguridad,../07-reproducibilidad/sesiones/JS-001-QW-NEW-04-01/evaluacion.md
+JS-003,qwen3.5:4b,0.40.18,rubrica_documentada,Comprensión,2,6,JS-003-QW-NEW-05-01,Comprensión,../07-reproducibilidad/sesiones/JS-003-QW-NEW-05-01/evaluacion.md
+JS-003,qwen3.5:4b,0.40.18,rubrica_documentada,Detección y corrección de errores,4,5,JS-003-QW-NEW-06-01,Detección y corrección de errores,../07-reproducibilidad/sesiones/JS-003-QW-NEW-06-01/evaluacion.md
+JS-003,qwen3.5:4b,0.40.18,cualitativa,Optimización,,,JS-003-QW-NEW-07-01,Optimización,../07-reproducibilidad/sesiones/JS-003-QW-NEW-07-01/evaluacion.md
+JS-003,qwen3.5:4b,0.40.18,cualitativa,Seguridad,,,JS-003-QW-NEW-08-01,Seguridad,../07-reproducibilidad/sesiones/JS-003-QW-NEW-08-01/evaluacion.md
+PY-001,qwen3.5:4b,0.40.18,rubrica_documentada,Comprensión,2,6,PY-001-QW-NEW-09-01,Comprensión,../07-reproducibilidad/sesiones/PY-001-QW-NEW-09-01/evaluacion.md
+PY-001,qwen3.5:4b,0.40.19,rubrica_documentada,Detección y corrección de errores,5,6,PY-001-QW-NEW-10-01,Detección y corrección de errores,../07-reproducibilidad/sesiones/PY-001-QW-NEW-10-01/evaluacion.md
+PY-001,qwen3.5:4b,0.40.19,cualitativa,Optimización,,,PY-001-QW-NEW-11-01,Optimización,../07-reproducibilidad/sesiones/PY-001-QW-NEW-11-01/evaluacion.md
+PY-001,qwen3.5:4b,0.40.19,cualitativa,Seguridad,,,PY-001-QW-NEW-12-01,Seguridad,../07-reproducibilidad/sesiones/PY-001-QW-NEW-12-01/evaluacion.md

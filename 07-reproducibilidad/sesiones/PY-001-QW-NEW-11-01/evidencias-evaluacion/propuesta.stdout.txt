@@ -1,0 +1,108 @@
+{
+  "casos_sqlite": {
+    "Carlos": {
+      "resultado": [
+        1,
+        "Carlos",
+        "usuario"
+      ],
+      "conexion_sigue_abierta": true
+    },
+    "Ana": {
+      "resultado": [
+        2,
+        "Ana",
+        "administrador"
+      ],
+      "conexion_sigue_abierta": true
+    },
+    "Inexistente": {
+      "resultado": null,
+      "conexion_sigue_abierta": true
+    },
+    "O'Connor": {
+      "resultado": [
+        3,
+        "O'Connor",
+        "usuario"
+      ],
+      "conexion_sigue_abierta": true
+    },
+    "carlos": {
+      "resultado": null,
+      "conexion_sigue_abierta": true
+    }
+  },
+  "doble_exito": {
+    "llamadas": [
+      "connect",
+      "enter",
+      "cursor",
+      [
+        "execute",
+        "SELECT id, nombre, rol FROM usuarios WHERE nombre = ?",
+        [
+          "O'Connor"
+        ]
+      ],
+      "fetchone",
+      [
+        "exit",
+        null
+      ]
+    ],
+    "resultado": [
+      3,
+      "O'Connor",
+      "usuario"
+    ],
+    "stdout": "",
+    "excepcion_propagada": false,
+    "close_invocado": false
+  },
+  "error_execute": {
+    "llamadas": [
+      "connect",
+      "enter",
+      "cursor",
+      [
+        "execute",
+        "SELECT id, nombre, rol FROM usuarios WHERE nombre = ?",
+        [
+          "O'Connor"
+        ]
+      ],
+      [
+        "exit",
+        "OperationalError"
+      ]
+    ],
+    "resultado": null,
+    "stdout": "Error en la base de datos: fallo sintetico de execute\n",
+    "excepcion_propagada": false,
+    "close_invocado": false
+  },
+  "error_fetchone": {
+    "llamadas": [
+      "connect",
+      "enter",
+      "cursor",
+      [
+        "execute",
+        "SELECT id, nombre, rol FROM usuarios WHERE nombre = ?",
+        [
+          "O'Connor"
+        ]
+      ],
+      "fetchone",
+      [
+        "exit",
+        "OperationalError"
+      ]
+    ],
+    "resultado": null,
+    "stdout": "Error en la base de datos: fallo sintetico de fetchone\n",
+    "excepcion_propagada": false,
+    "close_invocado": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "Carlos": {
+    "primera_fila": [
+      1,
+      "Carlos",
+      "usuario"
+    ],
+    "segunda_fila_disponible": true
+  },
+  "O'Connor": {
+    "primera_fila": [
+      2,
+      "O'Connor",
+      "usuario"
+    ]
+  },
+  "Inexistente": {
+    "primera_fila": null
+  },
+  "rutas_relativas": {
+    "primero": {
+      "creada": true,
+      "ruta_relativa_al_temporal": "primero\\usuarios.db"
+    },
+    "segundo": {
+      "creada": true,
+      "ruta_relativa_al_temporal": "segundo\\usuarios.db"
+    }
+  },
+  "error_sqlite": {
+    "tipo": "OperationalError",
+    "mensaje": "no such table: usuarios",
+    "propagado": true,
+    "cierre_en_flujo_normal_alcanzado": false,
+    "cierre_del_arnes_verificado": true
+  }
+}

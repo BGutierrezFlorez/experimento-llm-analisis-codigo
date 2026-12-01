@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Objetivo: detectar y corregir los defectos que impiden convertir la cadena de entrada a dd-MM-yyyy.\r\nInstrucciones: determina si el original compila; separa errores, advertencias, defectos funcionales y estilo. Explica la llamada a format, el formateador y el uso del reloj. Propón una clase pública JavaHoraActual completa. Para la entrada incluida debe imprimir «Fecha formateada: 20-11-2026» derivándola de la cadena, no del reloj. Propón validar el caso original y otra fecha ISO válida con espacios exteriores.\r\nFormato: tabla de diagnóstico, un bloque Java y tabla de comprobaciones esperadas.\r\nCriterios: clasificación correcta, compilabilidad, conversión efectiva y tolerancia de espacios.\r\nRestricciones: solo biblioteca estándar; no codifiques la salida como constante ni afirmes haber ejecutado pruebas.\r\n```java\r\nimport java.time.LocalDate;\r\nimport java.time.LocalTime;\r\nimport java.time.format.DateTimeFormatter;\r\n\r\npublic class JavaHoraActual {\r\n    public static void main(String[] args) {\r\n        String fechaActual = \" 2026-11-20 \";\r\n        System.out.println(\"fechaActual\" + fechaActual);\r\n        LocalDate fechaParaConvertir = LocalDate.now();\r\n        DateTimeFormatter formatter = DateTimeFormatter.ofPattern(\"dd-MM-yyyy\");\r\n        String formateString = fechaActual.format(String.valueOf(formatter));\r\n        System.out.println(\"fecha formateada\" + formateString);\r\n    }\r\n}\r\n```\r\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

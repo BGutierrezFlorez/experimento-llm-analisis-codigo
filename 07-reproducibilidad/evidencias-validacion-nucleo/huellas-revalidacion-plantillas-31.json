@@ -1,0 +1,65 @@
+[
+    {
+        "ruta":  "07-reproducibilidad/sesiones/JAVA-001-QW-NEW-02-01/prompt.txt",
+        "sha256_inventario":  "b6d29738f8fe40448fdb24730cee573741a4bfd9cc410865e5f51b85f8748417",
+        "sha256_manifiesto":  "b6d29738f8fe40448fdb24730cee573741a4bfd9cc410865e5f51b85f8748417",
+        "sha256_origen":  "b6d29738f8fe40448fdb24730cee573741a4bfd9cc410865e5f51b85f8748417",
+        "sha256_copia":  "b6d29738f8fe40448fdb24730cee573741a4bfd9cc410865e5f51b85f8748417"
+    },
+    {
+        "ruta":  "07-reproducibilidad/sesiones/JS-001-QW-NEW-01-01/prompt.txt",
+        "sha256_inventario":  "fc92905721f6c1576c6ef51594aef09b1531eb365f79390ce128e12fec503326",
+        "sha256_manifiesto":  "fc92905721f6c1576c6ef51594aef09b1531eb365f79390ce128e12fec503326",
+        "sha256_origen":  "fc92905721f6c1576c6ef51594aef09b1531eb365f79390ce128e12fec503326",
+        "sha256_copia":  "fc92905721f6c1576c6ef51594aef09b1531eb365f79390ce128e12fec503326"
+    },
+    {
+        "ruta":  "07-reproducibilidad/sesiones/JS-001-QW-NEW-03-01/prompt.txt",
+        "sha256_inventario":  "3e459eb8825d87df57c1d86257e75bc38313d9d9ab74102a14249b16c067630e",
+        "sha256_manifiesto":  "3e459eb8825d87df57c1d86257e75bc38313d9d9ab74102a14249b16c067630e",
+        "sha256_origen":  "3e459eb8825d87df57c1d86257e75bc38313d9d9ab74102a14249b16c067630e",
+        "sha256_copia":  "3e459eb8825d87df57c1d86257e75bc38313d9d9ab74102a14249b16c067630e"
+    },
+    {
+        "ruta":  "07-reproducibilidad/sesiones/JS-001-QW-NEW-04-01/prompt.txt",
+        "sha256_inventario":  "444469406d6c76761eaf2780ace3168c70d6697f1227aee4d565718e02f51ebe",
+        "sha256_manifiesto":  "444469406d6c76761eaf2780ace3168c70d6697f1227aee4d565718e02f51ebe",
+        "sha256_origen":  "444469406d6c76761eaf2780ace3168c70d6697f1227aee4d565718e02f51ebe",
+        "sha256_copia":  "444469406d6c76761eaf2780ace3168c70d6697f1227aee4d565718e02f51ebe"
+    },
+    {
+        "ruta":  "07-reproducibilidad/sesiones/JS-003-QW-NEW-05-01/prompt.txt",
+        "sha256_inventario":  "9768739b72d9b9fd3e8bab6d0c9ac4c86cf0bd1a26e8ce0e3d1f85446b72dd67",
+        "sha256_manifiesto":  "9768739b72d9b9fd3e8bab6d0c9ac4c86cf0bd1a26e8ce0e3d1f85446b72dd67",
+        "sha256_origen":  "9768739b72d9b9fd3e8bab6d0c9ac4c86cf0bd1a26e8ce0e3d1f85446b72dd67",
+        "sha256_copia":  "9768739b72d9b9fd3e8bab6d0c9ac4c86cf0bd1a26e8ce0e3d1f85446b72dd67"
+    },
+    {
+        "ruta":  "07-reproducibilidad/sesiones/JS-003-QW-NEW-06-01/prompt.txt",
+        "sha256_inventario":  "0bf72aa50a76d62642f8102b2f96a8e041cebb102490572c8adc0ac6f70a4dc5",
+        "sha256_manifiesto":  "0bf72aa50a76d62642f8102b2f96a8e041cebb102490572c8adc0ac6f70a4dc5",
+        "sha256_origen":  "0bf72aa50a76d62642f8102b2f96a8e041cebb102490572c8adc0ac6f70a4dc5",
+        "sha256_copia":  "0bf72aa50a76d62642f8102b2f96a8e041cebb102490572c8adc0ac6f70a4dc5"
+    },
+    {
+        "ruta":  "07-reproducibilidad/sesiones/JS-003-QW-NEW-07-01/prompt.txt",
+        "sha256_inventario":  "58d19b77106b58e881d0be00ceb9f33e0bffaf7b2a9430365c54d8fc10e0a4eb",
+        "sha256_manifiesto":  "58d19b77106b58e881d0be00ceb9f33e0bffaf7b2a9430365c54d8fc10e0a4eb",
+        "sha256_origen":  "58d19b77106b58e881d0be00ceb9f33e0bffaf7b2a9430365c54d8fc10e0a4eb",
+        "sha256_copia":  "58d19b77106b58e881d0be00ceb9f33e0bffaf7b2a9430365c54d8fc10e0a4eb"
+    },
+    {
+        "ruta":  "07-reproducibilidad/sesiones/JS-003-QW-NEW-08-01/prompt.txt",
+        "sha256_inventario":  "645ddd2a7f43fff4d1533b528c02728f4c0289b1a45197b83199ffb55a09c4d8",
+        "sha256_manifiesto":  "645ddd2a7f43fff4d1533b528c02728f4c0289b1a45197b83199ffb55a09c4d8",
+        "sha256_origen":  "645ddd2a7f43fff4d1533b528c02728f4c0289b1a45197b83199ffb55a09c4d8",
+        "sha256_copia":  "645ddd2a7f43fff4d1533b528c02728f4c0289b1a45197b83199ffb55a09c4d8"
+    },
+    {
+        "ruta":  "07-reproducibilidad/sesiones/PY-001-QW-NEW-09-01/prompt.txt",
+        "sha256_inventario":  "cca69b840ad74b7981ab3f9f13cda7a366fa009156f7f037f407b16359de3d8d",
+        "sha256_manifiesto":  "cca69b840ad74b7981ab3f9f13cda7a366fa009156f7f037f407b16359de3d8d",
+        "sha256_origen":  "cca69b840ad74b7981ab3f9f13cda7a366fa009156f7f037f407b16359de3d8d",
+        "sha256_copia":  "cca69b840ad74b7981ab3f9f13cda7a366fa009156f7f037f407b16359de3d8d"
+    }
+]

@@ -1,0 +1,10 @@
+{
+  "ejecutable": "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Ollama\\ollama.EXE",
+  "ollama_cliente": "ollama version is 0.40.19",
+  "ollama_servidor": "0.40.19",
+  "servidor": "http://127.0.0.1:11434/api",
+  "proyecto": "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo",
+  "python": "3.15.2",
+  "sqlite": "3.53.4",
+  "captura_utc": "2026-11-28T00:35:11.047204+00:00"
+}

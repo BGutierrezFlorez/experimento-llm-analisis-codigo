@@ -1,0 +1,3 @@
+connect: success; new SQLite file exists
+execute: OperationalError: no such table: usuarios
+connection closed and temporary directory removed

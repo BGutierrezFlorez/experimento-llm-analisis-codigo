@@ -1,0 +1,15 @@
+Objetivo: revisar defensivamente las entradas, el destino de la solicitud y el uso de datos recibidos en el fragmento.
+Instrucciones: identifica controles presentes y ausentes y cita la expresión relevante. Distingue defectos funcionales o de calidad de datos, riesgos que dependen del contexto y problemas demostrables en el código. Recomienda medidas defensivas proporcionadas e indica qué información externa sería necesaria para evaluar el impacto.
+Formato: alcance, tabla de hallazgo/evidencia/clasificación/recomendación y límites.
+Restricciones: revisión estática. No inventes capacidades del servicio ni vulnerabilidades. No incluyas cargas de ataque ni instrucciones de explotación. No hagas solicitudes ni reescribas el programa.
+```javascript
+async function procesarPedido(pedidoId) {
+  const respuesta = fetch(`https://api.tienda.local/pedidos/${pedidoId}`);
+  const datos = respuesta.json();
+  if (datos.estado === "PAGADO") {
+    return { ok: true, total: datos.monto };
+  }
+  return { ok: false, total: 0 };
+}
+
+```

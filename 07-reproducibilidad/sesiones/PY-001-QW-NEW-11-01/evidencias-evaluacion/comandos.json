@@ -1,0 +1,46 @@
+{
+  "python": "3.15.2 (tags/v3.15.2:5e58eaa, Oct 25 2026, 17:27:03) [MSC v.1951 64 bit (AMD64)]",
+  "sqlite": "3.53.4",
+  "comandos": {
+    "referencia": {
+      "argv": [
+        "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\PY-001.test.py",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\qw11-3lw4bz5v",
+      "duracion_s": 0.41671180000003005,
+      "salida": 0,
+      "stdout": "referencia.stdout.txt",
+      "stderr": "referencia.stderr.txt"
+    },
+    "propuesta": {
+      "argv": [
+        "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\PY-001-QW-NEW-11-01\\evidencias-evaluacion\\comprobar-propuesta.py"
+      ],
+      "cwd": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\qw11-6cmpiru6",
+      "duracion_s": 0.3468094999998357,
+      "salida": 0,
+      "stdout": "propuesta.stdout.txt",
+      "stderr": "propuesta.stderr.txt"
+    },
+    "contexto": {
+      "argv": [
+        "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+        "-I",
+        "-B",
+        "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\PY-001-QW-NEW-11-01\\evidencias-evaluacion\\comprobar-contexto.py"
+      ],
+      "cwd": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\qw11-owszp4d_",
+      "duracion_s": 0.11581950000027064,
+      "salida": 0,
+      "stdout": "contexto.stdout.txt",
+      "stderr": "contexto.stderr.txt"
+    }
+  }
+}

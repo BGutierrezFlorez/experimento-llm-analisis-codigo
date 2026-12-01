@@ -1,0 +1,65 @@
+{
+  "cwd": "E:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo",
+  "auditoria": [
+    [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Ollama\\ollama.EXE",
+      "--version"
+    ],
+    "GET http://127.0.0.1:11434/api/version",
+    "GET http://127.0.0.1:11434/api/tags",
+    {
+      "metodo": "POST",
+      "url": "http://127.0.0.1:11434/api/show",
+      "cuerpo": {
+        "model": "qwen3.5:4b"
+      }
+    }
+  ],
+  "componentes": "SHA-256 y tamaños del manifiesto interno y sus seis componentes",
+  "python": {
+    "argv": [
+      "C:\\Users\\BRATCINEY\\AppData\\Local\\Programs\\Python\\Python315\\python.exe",
+      "-I",
+      "-B",
+      "07-reproducibilidad\\PY-001.test.py",
+      "-v"
+    ],
+    "salida": 0,
+    "aprobadas": 9,
+    "duracion_unittest_s": 0.009
+  },
+  "host": "pwsh -NoProfile -Command",
+  "plantillas": {
+    "invocacion": [
+      "07-reproducibilidad\\Invoke-JS001Comprension.ENM-001.ps1",
+      "-VerifyTemplates"
+    ],
+    "salida": 0,
+    "resueltas": 12,
+    "prompts_archivados_identicos": 9,
+    "stdout": "verificacion-plantillas.stdout.txt"
+  },
+  "preparacion": {
+    "invocacion": [
+      "07-reproducibilidad\\Invoke-JS001Comprension.ENM-001.ps1",
+      "-Mode",
+      "Prepare",
+      "-Template",
+      "QW-NEW-10",
+      "-SessionDirectory",
+      "07-reproducibilidad\\sesiones\\PY-001-QW-NEW-10-01"
+    ],
+    "salida": 0,
+    "estado": "preparada; no ejecutada"
+  },
+  "verificacion_final": {
+    "manifiestos_previos": 23,
+    "entradas_previas": 192,
+    "archivos_preparados": 6,
+    "entradas_sesion": 5,
+    "prompt_identico_a_json": true,
+    "sesiones_ejecutadas_y_evaluadas": 9,
+    "registros_csv": 15,
+    "indice_git_vacio": true
+  }
+}

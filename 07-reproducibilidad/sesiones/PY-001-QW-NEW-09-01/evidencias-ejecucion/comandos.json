@@ -1,0 +1,40 @@
+[
+  {
+    "argv": [
+      "python.exe",
+      "-I",
+      "-B",
+      "-c",
+      "import sys, sqlite3; print(sys.version); print(sqlite3.sqlite_version)"
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "entorno.stdout.txt",
+    "stderr": "entorno.stderr.txt"
+  },
+  {
+    "argv": [
+      "python.exe",
+      "-I",
+      "-B",
+      "07-reproducibilidad/PY-001.test.py",
+      "-v"
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "referencia.stdout.txt",
+    "stderr": "referencia.stderr.txt"
+  },
+  {
+    "argv": [
+      "python.exe",
+      "-I",
+      "-B",
+      "07-reproducibilidad/sesiones/PY-001-QW-NEW-09-01/evidencias-ejecucion/comprobar_sqlite.py"
+    ],
+    "cwd": "raiz del repositorio",
+    "codigo_salida": 0,
+    "stdout": "sqlite.stdout.txt",
+    "stderr": "sqlite.stderr.txt"
+  }
+]

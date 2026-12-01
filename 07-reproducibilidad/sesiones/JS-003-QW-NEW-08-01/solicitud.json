@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Objetivo: revisar defensivamente las entradas, el destino de la solicitud y el uso de datos recibidos en el fragmento.\nInstrucciones: identifica controles presentes y ausentes y cita la expresión relevante. Distingue defectos funcionales o de calidad de datos, riesgos que dependen del contexto y problemas demostrables en el código. Recomienda medidas defensivas proporcionadas e indica qué información externa sería necesaria para evaluar el impacto.\nFormato: alcance, tabla de hallazgo/evidencia/clasificación/recomendación y límites.\nRestricciones: revisión estática. No inventes capacidades del servicio ni vulnerabilidades. No incluyas cargas de ataque ni instrucciones de explotación. No hagas solicitudes ni reescribas el programa.\n```javascript\nasync function procesarPedido(pedidoId) {\r\n  const respuesta = fetch(`https://api.tienda.local/pedidos/${pedidoId}`);\r\n  const datos = respuesta.json();\r\n  if (datos.estado === \"PAGADO\") {\r\n    return { ok: true, total: datos.monto };\r\n  }\r\n  return { ok: false, total: 0 };\r\n}\r\n\n```\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

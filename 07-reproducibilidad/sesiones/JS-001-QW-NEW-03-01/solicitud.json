@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Objetivo: evaluar si es posible simplificar el programa sin cambiar su comportamiento observable.\r\nInstrucciones: justifica hasta dos cambios de legibilidad o recomienda conservar el original. Si propones cambios, entrega el programa completo y explica cómo preserva orden, mensajes, retornos y llamada de ejemplo. Propón comparar el caso nominal, edad 18, nombre vacío, edad 17 y edad como cadena.\r\nFormato: decisión, tabla de justificación, bloque JavaScript si procede y tabla de equivalencia.\r\nCriterios: beneficio concreto, claridad y equivalencia observable.\r\nRestricciones: no añadas validaciones, dependencias ni efectos; conserva las reglas de coerción. No afirmes mejoras de rendimiento sin medición ni ejecuciones no realizadas.\r\n```javascript\r\n\r\nfunction registrarUsuario(nombre, edad, correo) {\r\n    if (nombre === \"\") {\r\n        console.log(\"El nombre es obligatorio\");\r\n        return;\r\n    }\r\n\r\n    if (edad < 18) {\r\n        console.log(\"El usuario debe ser mayor de edad\");\r\n        return;\r\n    }\r\n\r\n    const usuario = {\r\n        nombre: nombre,\r\n        edad: edad,\r\n        correo: correo\r\n    };\r\n\r\n    console.log(\"Usuario registrado:\", usuario);\r\n    return usuario;\r\n}\r\n\r\nregistrarUsuario(\"Carlos\", 20, \"carlos@email.com\");\r\n\r\n```\r\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

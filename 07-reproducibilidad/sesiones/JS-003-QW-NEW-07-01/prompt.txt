@@ -1,0 +1,15 @@
+Objetivo: determinar si el fragmento puede simplificarse sin cambiar su comportamiento observable actual.
+Instrucciones: recomienda conservar el código o justifica hasta dos cambios equivalentes. Si propones cambios, explica cómo conservan las llamadas externas, su orden y los valores o rechazos observables. Si una mejora corrige un defecto y por tanto cambia el comportamiento, descríbela por separado como corrección funcional, no como optimización equivalente.
+Formato: decisión, tabla de justificación y equivalencia, bloque JavaScript solo si procede y comprobaciones con fetch simulado.
+Restricciones: no añadas dependencias ni reglas de negocio. No afirmes mejoras de rendimiento sin medición. No hagas solicitudes reales ni afirmes haber ejecutado pruebas.
+```javascript
+async function procesarPedido(pedidoId) {
+  const respuesta = fetch(`https://api.tienda.local/pedidos/${pedidoId}`);
+  const datos = respuesta.json();
+  if (datos.estado === "PAGADO") {
+    return { ok: true, total: datos.monto };
+  }
+  return { ok: false, total: 0 };
+}
+
+```

@@ -20,3 +20,7 @@ __pycache__/
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# Dependencias y bytecode generados localmente
+node_modules/
+*.class

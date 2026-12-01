@@ -1,0 +1,15 @@
+Objetivo: detectar y corregir los defectos funcionales del fragmento.
+Instrucciones: identifica los fallos demostrables y sus consecuencias. Distingue la corrección mínima de las mejoras de robustez. Entrega una función completa con el cambio mínimo que permita procesar una respuesta exitosa, conservando la interfaz y las ramas de negocio expresadas en el código. Separa cualquier propuesta de manejo de errores o validación adicional. Propón comprobaciones con fetch simulado.
+Formato: tabla de hallazgos con evidencia, bloque de corrección mínima y tabla de comprobaciones propuestas.
+Restricciones: no inventes un contrato de la API, reglas de negocio ni resultados de ejecución. No hagas solicitudes reales.
+```javascript
+async function procesarPedido(pedidoId) {
+  const respuesta = fetch(`https://api.tienda.local/pedidos/${pedidoId}`);
+  const datos = respuesta.json();
+  if (datos.estado === "PAGADO") {
+    return { ok: true, total: datos.monto };
+  }
+  return { ok: false, total: 0 };
+}
+
+```

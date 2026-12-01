@@ -1,0 +1,197 @@
+TAP version 13
+# Subtest: A. Caracterización del original (reproducir el defecto no es corregirlo)
+    # Subtest: pedido pagado
+    ok 1 - pedido pagado
+      ---
+      duration_ms: 7.3122
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # Subtest: pedido no pagado
+    ok 2 - pedido no pagado
+      ---
+      duration_ms: 2.2577
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # Subtest: HTTP 404
+    ok 3 - HTTP 404
+      ---
+      duration_ms: 2.1224
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # Subtest: HTTP 500
+    ok 4 - HTTP 500
+      ---
+      duration_ms: 2.2063
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # Subtest: fallo de red
+    ok 5 - fallo de red
+      ---
+      duration_ms: 2.5281
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # Subtest: JSON inválido
+    ok 6 - JSON inválido
+      ---
+      duration_ms: 2.3739
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # Subtest: monto ausente
+    ok 7 - monto ausente
+      ---
+      duration_ms: 4.2251
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # Subtest: null (inválido solo bajo el contrato de cadena no vacía)
+    ok 8 - null (inválido solo bajo el contrato de cadena no vacía)
+      ---
+      duration_ms: 2.0199
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/null"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/null"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    1..8
+ok 1 - A. Caracterización del original (reproducir el defecto no es corregirlo)
+  ---
+  duration_ms: 27.5204
+  type: 'suite'
+  ...
+# Subtest: B. Corrección mínima independiente del evaluador
+    # Subtest: pagado
+    ok 1 - pagado
+      ---
+      duration_ms: 3.1937
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # Subtest: no pagado
+    ok 2 - no pagado
+      ---
+      duration_ms: 2.1571
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+    # Subtest: sin el primer await: la prueba nominal detecta el TypeError antes de json
+    ok 3 - sin el primer await: la prueba nominal detecta el TypeError antes de json
+      ---
+      duration_ms: 7.3662
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"código probado"}}
+    # Subtest: sin el segundo await: la prueba nominal detecta la rama no pagada incorrecta
+    ok 4 - sin el segundo await: la prueba nominal detecta la rama no pagada incorrecta
+      ---
+      duration_ms: 4.554
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":false,"total":0}}}
+    1..4
+ok 2 - B. Corrección mínima independiente del evaluador
+  ---
+  duration_ms: 17.9537
+  type: 'suite'
+  ...
+# Subtest: C. Robustez: límites observados de la corrección mínima, no criterios de negocio
+    # Subtest: HTTP 404
+    ok 1 - HTTP 404
+      ---
+      duration_ms: 2.142
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # Subtest: HTTP 500
+    ok 2 - HTTP 500
+      ---
+      duration_ms: 1.9324
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # Subtest: fallo de red
+    ok 3 - fallo de red
+      ---
+      duration_ms: 2.0775
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"fetch simulado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]}],"outcome":{"rejected":"TypeError","origin":"fetch simulado"}}
+    # Subtest: JSON inválido
+    ok 4 - JSON inválido
+      ---
+      duration_ms: 2.1523
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"rejected":"SyntaxError","origin":"json simulado"}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"rejected":"SyntaxError","origin":"json simulado"}}
+    # Subtest: monto ausente
+    ok 5 - monto ausente
+      ---
+      duration_ms: 2.8036
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":{"type":"undefined"}}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/pedido-sintetico"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":{"type":"undefined"}}}}
+    # Subtest: null (inválido solo bajo el contrato de cadena no vacía)
+    ok 6 - null (inválido solo bajo el contrato de cadena no vacía)
+      ---
+      duration_ms: 1.9125
+      type: 'test'
+      ...
+    # esperado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/null"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # observado: {"events":[{"method":"fetch","args":["https://api.tienda.local/pedidos/null"]},{"method":"json"}],"outcome":{"resolved":{"ok":true,"total":125}}}
+    # Subtest: Política no aprobada: distinguir forma de error HTTP, de red y de parseo del resultado de negocio
+    ok 7 - Política no aprobada: distinguir forma de error HTTP, de red y de parseo del resultado de negocio # TODO
+      ---
+      duration_ms: 0.1095
+      type: 'test'
+      ...
+    # Subtest: Política no aprobada: definir requisitos de monto sin sustituirlo por un valor inventado
+    ok 8 - Política no aprobada: definir requisitos de monto sin sustituirlo por un valor inventado # TODO
+      ---
+      duration_ms: 0.0742
+      type: 'test'
+      ...
+    # Subtest: Política no aprobada: si se exige cadena no vacía, rechazar null antes de fetch
+    ok 9 - Política no aprobada: si se exige cadena no vacía, rechazar null antes de fetch # TODO
+      ---
+      duration_ms: 0.0621
+      type: 'test'
+      ...
+    1..9
+ok 3 - C. Robustez: límites observados de la corrección mínima, no criterios de negocio
+  ---
+  duration_ms: 14.1822
+  type: 'suite'
+  ...
+1..3
+# tests 21
+# suites 3
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 3
+# duration_ms 259.499

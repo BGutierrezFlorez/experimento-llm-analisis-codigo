@@ -1,0 +1,1 @@
+Resultado esperado: { ok: true, total: 50.5 }

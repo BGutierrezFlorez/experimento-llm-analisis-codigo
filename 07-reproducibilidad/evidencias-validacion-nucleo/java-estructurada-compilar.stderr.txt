@@ -1,0 +1,4 @@
+JavaHoraActual.java:5: error: error while writing JavaHoraActual: C:\Users\BRATCINEY\AppData\Local\Temp\nucleo-qw-qa-08vp0d2k\trabajo-java\estructurada\JavaHoraActual.class
+public class JavaHoraActual {
+       ^
+1 error

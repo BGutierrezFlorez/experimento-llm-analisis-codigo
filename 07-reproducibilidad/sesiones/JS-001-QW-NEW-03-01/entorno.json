@@ -1,0 +1,12 @@
+{
+  "plantilla": "QW-NEW-03",
+  "catalogo": "04-prompts/prompts-qwen.md",
+  "original": "03-codigo-pruebas/javascript/JS-001 — Registro de usuarios.js",
+  "preparada_utc": "2026-11-27T12:43:52.0344576+00:00",
+  "estado": "preparada; no ejecutada",
+  "servidor": "http://127.0.0.1:11434/api",
+  "ollama_cliente": "ollama version is 0.40.18",
+  "ollama_servidor": "0.40.18",
+  "powershell": "7.7.0",
+  "sistema": "Microsoft Windows NT 10.0.26100.0"
+}

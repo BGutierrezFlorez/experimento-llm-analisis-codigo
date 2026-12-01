@@ -1,0 +1,129 @@
+{
+  "captures": [
+    {
+      "file": "codigo-original.java",
+      "expected": "0e53943d009385b69d427fe609cf54d00de888a3fd335c05eb2fbe7e4219549c",
+      "actual": "0e53943d009385b69d427fe609cf54d00de888a3fd335c05eb2fbe7e4219549c"
+    },
+    {
+      "file": "ejecucion.json",
+      "expected": "a8a8091b149ac86e72bbe61185647b9d2ff2b5935ea065559e232b9b57613083",
+      "actual": "a8a8091b149ac86e72bbe61185647b9d2ff2b5935ea065559e232b9b57613083"
+    },
+    {
+      "file": "entorno.json",
+      "expected": "dc48dbeda36859520de3fc9f33ede6d835e874d5581dfb57270ced568a13c952",
+      "actual": "dc48dbeda36859520de3fc9f33ede6d835e874d5581dfb57270ced568a13c952"
+    },
+    {
+      "file": "modelo.json",
+      "expected": "9a06507a99c09a343a8d583536b4c3771cafdae3686eda713395e570a1244909",
+      "actual": "9a06507a99c09a343a8d583536b4c3771cafdae3686eda713395e570a1244909"
+    },
+    {
+      "file": "prompt.txt",
+      "expected": "b6d29738f8fe40448fdb24730cee573741a4bfd9cc410865e5f51b85f8748417",
+      "actual": "b6d29738f8fe40448fdb24730cee573741a4bfd9cc410865e5f51b85f8748417"
+    },
+    {
+      "file": "respuesta.json",
+      "expected": "9404970d2029b6dee6751ba1f93387b8c3b7a22c933dd10fecee72e6187d8a28",
+      "actual": "9404970d2029b6dee6751ba1f93387b8c3b7a22c933dd10fecee72e6187d8a28"
+    },
+    {
+      "file": "respuesta.md",
+      "expected": "69eb3491f10d3d1978fab8013fa0c27f5a198ccc4cbc78f256add80fe03b6e8a",
+      "actual": "69eb3491f10d3d1978fab8013fa0c27f5a198ccc4cbc78f256add80fe03b6e8a"
+    },
+    {
+      "file": "solicitud.json",
+      "expected": "bb30749755a05e109b90f227d10000544d9378738e8f4758eccaba6a1e77473e",
+      "actual": "bb30749755a05e109b90f227d10000544d9378738e8f4758eccaba6a1e77473e"
+    }
+  ],
+  "localComparison": {
+    "equal": false,
+    "localSha": "55d2783bd631763ea7f0e6f9eee6c61359944826d026256361c605129a085fff",
+    "changedLines": [
+      {
+        "line": 7,
+        "capture": "        String fechaActual = \" 2026-11-20 \";",
+        "local": "        String fechaActual = \" 2026-11-24 \";"
+      }
+    ]
+  },
+  "promptMatchesRequest": true,
+  "promptMatchesTemplateAfterEolNormalization": true,
+  "promptBlockExtraTerminator": "\r\n",
+  "responseMatchesJson": true,
+  "request": {
+    "model": "qwen3.5:4b",
+    "think": false,
+    "stream": false,
+    "options": {
+      "temperature": 0,
+      "seed": 27,
+      "top_k": 20,
+      "top_p": 0.95,
+      "num_ctx": 8192,
+      "num_predict": 3072
+    }
+  },
+  "run": {
+    "inicio_utc": "2026-11-24T15:26:33.6162589+00:00",
+    "estado": "completada",
+    "http": 200,
+    "done": true,
+    "done_reason": "stop",
+    "fin_utc": "2026-11-24T15:29:47.4911011+00:00"
+  },
+  "env": {
+    "plantilla": "QW-NEW-02",
+    "catalogo": "04-prompts/prompts-qwen.md",
+    "original": "03-codigo-pruebas/Java/JavaHoraActual.java",
+    "preparada_utc": "2026-11-24T15:24:24.8028695+00:00",
+    "estado": "preparada; no ejecutada",
+    "servidor": "http://127.0.0.1:11434/api",
+    "ollama_cliente": "ollama version is 0.40.18",
+    "ollama_servidor": "0.40.18",
+    "powershell": "7.7.0",
+    "sistema": "Microsoft Windows NT 10.0.26100.0"
+  },
+  "model": {
+    "name": "qwen3.5:4b",
+    "model": "qwen3.5:4b",
+    "modified_at": "2026-11-13T20:25:04.3740542-05:00",
+    "size": 3324173934,
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "details": {
+      "parent_model": "model.gguf",
+      "format": "gguf",
+      "family": "qwen35",
+      "families": [
+        "qwen35"
+      ],
+      "parameter_size": "4.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools",
+      "thinking"
+    ]
+  },
+  "metrics": {
+    "total_duration": 193560391100,
+    "load_duration": 10711402300,
+    "prompt_eval_count": 338,
+    "prompt_eval_duration": 15634310000,
+    "eval_count": 1007,
+    "eval_duration": 167189857000,
+    "done": true,
+    "done_reason": "stop"
+  },
+  "historicalSha": "f2d82fee05aa32636356297d0b546e5a14c4863db3998c044f02067dc398a5cb"
+}

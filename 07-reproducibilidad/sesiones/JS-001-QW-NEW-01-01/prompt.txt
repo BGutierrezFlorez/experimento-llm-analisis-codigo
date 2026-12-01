@@ -1,0 +1,31 @@
+Objetivo: explicar el comportamiento observable del programa en Node.js.
+Instrucciones: describe las entradas y el orden de las condiciones. Traza la llamada incluida, un nombre vacío con edad 20 y un nombre no vacío con edad 17. Indica ramas, argumentos de console.log y valores devueltos; distingue la impresión de la devolución.
+Formato: pasos del flujo, tabla de trazas y límites del análisis.
+Criterios: orden de ramas, mensajes, argumentos, retornos y fidelidad al código.
+Restricciones: no ejecutes ni corrijas el código; no supongas validaciones ni un formato de consola universal.
+```javascript
+
+function registrarUsuario(nombre, edad, correo) {
+    if (nombre === "") {
+        console.log("El nombre es obligatorio");
+        return;
+    }
+
+    if (edad < 18) {
+        console.log("El usuario debe ser mayor de edad");
+        return;
+    }
+
+    const usuario = {
+        nombre: nombre,
+        edad: edad,
+        correo: correo
+    };
+
+    console.log("Usuario registrado:", usuario);
+    return usuario;
+}
+
+registrarUsuario("Carlos", 20, "carlos@email.com");
+
+```

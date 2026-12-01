@@ -1,0 +1,1239 @@
+{
+  group: 'nombre',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Nombre sintético',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Nombre sintético',
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Nombre sintético',
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Nombre sintético',
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Nombre sintético',
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'nombre',
+  inputs: [
+    {
+      field: 'nombre',
+      value: '',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'El nombre es obligatorio'
+      ]
+    ],
+    returned: undefined,
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'El nombre es obligatorio'
+      ]
+    ],
+    returned: undefined,
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'nombre',
+  inputs: [
+    {
+      field: 'nombre',
+      value: null,
+      type: 'null (typeof: object)'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: null,
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: null,
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: null,
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: null,
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'nombre',
+  inputs: [
+    {
+      field: 'nombre',
+      value: undefined,
+      type: 'undefined'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: undefined,
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: undefined,
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: undefined,
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: undefined,
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'nombre',
+  inputs: [
+    {
+      field: 'nombre',
+      value: '   ',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: '   ',
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: '   ',
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: '   ',
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: '   ',
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'nombre',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 42,
+      type: 'number'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 42,
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 42,
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 42,
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 42,
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 18,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 18,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 18,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 18,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 18,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 17,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'El usuario debe ser mayor de edad'
+      ]
+    ],
+    returned: undefined,
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'El usuario debe ser mayor de edad'
+      ]
+    ],
+    returned: undefined,
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: '20',
+      type: 'string'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: '20',
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: '20',
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: '20',
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: '20',
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 'abc',
+      type: 'string'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 'abc',
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 'abc',
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 'abc',
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 'abc',
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: NaN,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: NaN,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: NaN,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: NaN,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: NaN,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: undefined,
+      type: 'undefined'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: undefined,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: undefined,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: undefined,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: undefined,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: Infinity,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: Infinity,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: Infinity,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: Infinity,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: Infinity,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: null,
+      type: 'null (typeof: object)'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'El usuario debe ser mayor de edad'
+      ]
+    ],
+    returned: undefined,
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'El usuario debe ser mayor de edad'
+      ]
+    ],
+    returned: undefined,
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'edad',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 18.5,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 18.5,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 18.5,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 18.5,
+          correo: 'persona@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 18.5,
+      correo: 'persona@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'correo',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'registro@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: 'registro@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: 'registro@example.test'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: 'registro@example.test'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: 'registro@example.test'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'correo',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: '',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: ''
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: ''
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: ''
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: ''
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'correo',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'sin-arroba',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: 'sin-arroba'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: 'sin-arroba'
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: 'sin-arroba'
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: 'sin-arroba'
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'correo',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: null,
+      type: 'null (typeof: object)'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: null
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: null
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: null
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: null
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'correo',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: undefined,
+      type: 'undefined'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: undefined
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: undefined
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: undefined
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: undefined
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'correo',
+  inputs: [
+    {
+      field: 'nombre',
+      value: 'Persona Sintética',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 20,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 42,
+      type: 'number'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: 42
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: 42
+    },
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'Usuario registrado:',
+        {
+          nombre: 'Persona Sintética',
+          edad: 20,
+          correo: 42
+        }
+      ]
+    ],
+    returned: {
+      nombre: 'Persona Sintética',
+      edad: 20,
+      correo: 42
+    },
+    exception: null
+  },
+  pass: true
+}
+{
+  group: 'precedencia de guardas',
+  inputs: [
+    {
+      field: 'nombre',
+      value: '',
+      type: 'string'
+    },
+    {
+      field: 'edad',
+      value: 17,
+      type: 'number'
+    },
+    {
+      field: 'correo',
+      value: 'persona@example.test',
+      type: 'string'
+    }
+  ],
+  expected: {
+    logs: [
+      [
+        'El nombre es obligatorio'
+      ]
+    ],
+    returned: undefined,
+    exception: null
+  },
+  observed: {
+    logs: [
+      [
+        'El nombre es obligatorio'
+      ]
+    ],
+    returned: undefined,
+    exception: null
+  },
+  pass: true
+}

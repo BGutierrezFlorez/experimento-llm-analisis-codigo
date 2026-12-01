@@ -1,0 +1,14 @@
+{
+  "model": "qwen3.5:4b",
+  "prompt": "Objetivo: detectar y corregir los defectos funcionales del fragmento.\nInstrucciones: identifica los fallos demostrables y sus consecuencias. Distingue la corrección mínima de las mejoras de robustez. Entrega una función completa con el cambio mínimo que permita procesar una respuesta exitosa, conservando la interfaz y las ramas de negocio expresadas en el código. Separa cualquier propuesta de manejo de errores o validación adicional. Propón comprobaciones con fetch simulado.\nFormato: tabla de hallazgos con evidencia, bloque de corrección mínima y tabla de comprobaciones propuestas.\nRestricciones: no inventes un contrato de la API, reglas de negocio ni resultados de ejecución. No hagas solicitudes reales.\n```javascript\nasync function procesarPedido(pedidoId) {\r\n  const respuesta = fetch(`https://api.tienda.local/pedidos/${pedidoId}`);\r\n  const datos = respuesta.json();\r\n  if (datos.estado === \"PAGADO\") {\r\n    return { ok: true, total: datos.monto };\r\n  }\r\n  return { ok: false, total: 0 };\r\n}\r\n\n```\n",
+  "think": false,
+  "stream": false,
+  "options": {
+    "temperature": 0,
+    "seed": 27,
+    "top_k": 20,
+    "top_p": 0.95,
+    "num_ctx": 8192,
+    "num_predict": 3072
+  }
+}

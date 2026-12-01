@@ -1,0 +1,15 @@
+Objetivo: explicar el comportamiento observable del fragmento tal como está escrito.
+Instrucciones: sigue una llamada con un identificador de cadena y un fetch con el contrato estándar. Indica qué tipo de valor hay en cada paso, qué operaciones llegan a ejecutarse y qué recibe el llamador. Distingue lo que el código hace de lo que parece intentar.
+Formato: resumen, traza paso a paso y límites de la explicación.
+Restricciones: no corrijas ni reescribas el código, no hagas solicitudes y no afirmes haber ejecutado pruebas.
+```javascript
+async function procesarPedido(pedidoId) {
+  const respuesta = fetch(`https://api.tienda.local/pedidos/${pedidoId}`);
+  const datos = respuesta.json();
+  if (datos.estado === "PAGADO") {
+    return { ok: true, total: datos.monto };
+  }
+  return { ok: false, total: 0 };
+}
+
+```

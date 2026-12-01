@@ -1,0 +1,2 @@
+fechaActual 2026-11-20 
+fecha formateadaValue(DayOfMonth,2)'-'Value(MonthOfYear,2)'-'Value(YearOfEra,4,19,EXCEEDS_PAD)

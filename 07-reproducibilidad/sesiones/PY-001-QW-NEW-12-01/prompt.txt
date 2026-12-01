@@ -1,0 +1,4 @@
+Realiza una revisión defensiva estática del fragmento Python. Examina cómo la entrada llega a SQLite, cómo se selecciona el archivo de datos, cómo se gestionan los recursos y qué datos devuelve la función. Cita la expresión relevante y distingue defectos demostrables, riesgos condicionados y límites de la evidencia. Propón medidas proporcionadas. No incluyas cargas de ataque, instrucciones de explotación ni pruebas contra datos reales.
+```python
+import sqlite3def obtener_usuario(nombre_usuario):    conexion = sqlite3.connect("usuarios.db")    cursor = conexion.cursor()    consulta = "SELECT id, nombre, rol FROM usuarios WHERE nombre = '" + nombre_usuario + "'"    cursor.execute(consulta)    resultado = cursor.fetchone()    conexion.close()    return resultado
+```

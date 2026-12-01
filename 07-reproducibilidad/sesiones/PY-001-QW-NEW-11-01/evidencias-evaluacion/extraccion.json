@@ -1,0 +1,15 @@
+{
+  "fuente": "respuesta.md",
+  "sha256_fuente": "734fa29b5bab8be08bd4d5ac03903c755db23a6568d9d515284605991c83b004",
+  "inicio_byte": 839,
+  "fin_byte_exclusivo": 1528,
+  "bytes": 689,
+  "sha256": "0ae2642bd9a5e66afcc2040f9b6d81f572ffc5d560864a36f9bab2339233775e",
+  "ast_parse": "válido",
+  "original": {
+    "mensaje": "invalid syntax",
+    "linea": 1,
+    "columna": 19,
+    "union_columna": 8
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "cwd": "D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo",
+  "copies": [
+    {
+      "from": "07-reproducibilidad/sesiones/JS-001-QW-NEW-04-01/codigo-original.js",
+      "to": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JS-001-QW-NEW-04-01-IotAOx\\codigo-original.js",
+      "sha256": "c9359363e85fd1b509e65463b60260d0fc34ff5720634186e04cb32827ff4c3b"
+    },
+    {
+      "from": "07-reproducibilidad/preparacion-JS-001-QW-NEW-03-01/comprobar-equivalencia.cjs",
+      "to": "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JS-001-QW-NEW-04-01-IotAOx\\comprobar-equivalencia.cjs",
+      "sha256": "aaffb097d41046cc8cfdcc83f3cc58a599187bcf1b751866e7b5c1158bb856cf"
+    }
+  ],
+  "commands": [
+    {
+      "id": "version",
+      "command": "\"C:\\Program Files\\nodejs\\node.exe\" --version",
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--version"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "version.stdout.txt",
+      "stderr": "version.stderr.txt"
+    },
+    {
+      "id": "sintaxis",
+      "command": "\"C:\\Program Files\\nodejs\\node.exe\" --check \"D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\JS-001-QW-NEW-04-01\\codigo-original.js\"",
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "--check",
+        "D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\JS-001-QW-NEW-04-01\\codigo-original.js"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "sintaxis.stdout.txt",
+      "stderr": "sintaxis.stderr.txt"
+    },
+    {
+      "id": "previstas",
+      "command": "\"C:\\Program Files\\nodejs\\node.exe\" \"C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JS-001-QW-NEW-04-01-IotAOx\\comprobar-equivalencia.cjs\"",
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "C:\\Users\\BRATCI~1\\AppData\\Local\\Temp\\JS-001-QW-NEW-04-01-IotAOx\\comprobar-equivalencia.cjs"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "previstas.stdout.txt",
+      "stderr": "previstas.stderr.txt"
+    },
+    {
+      "id": "complementarias",
+      "command": "\"C:\\Program Files\\nodejs\\node.exe\" \"D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\JS-001-QW-NEW-04-01\\evidencias-ejecucion\\comprobar-entradas.cjs\" \"D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\JS-001-QW-NEW-04-01\\codigo-original.js\"",
+      "argv": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\JS-001-QW-NEW-04-01\\evidencias-ejecucion\\comprobar-entradas.cjs",
+        "D:\\experimento-llm-analisis-codigo\\experimento-llm-analisis-codigo\\07-reproducibilidad\\sesiones\\JS-001-QW-NEW-04-01\\codigo-original.js"
+      ],
+      "exit": 0,
+      "signal": null,
+      "stdout": "complementarias.stdout.txt",
+      "stderr": "complementarias.stderr.txt"
+    }
+  ]
+}

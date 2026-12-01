@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\experimento-llm-analisis-codigo\experimento-llm-analisis-codigo\07-reproducibilidad\sesiones\PY-001-QW-NEW-10-01\evidencias-evaluacion\suite-qwen.py", line 96, in <module>
+    test_obtener_usuario_inyeccion_sql()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\experimento-llm-analisis-codigo\experimento-llm-analisis-codigo\07-reproducibilidad\sesiones\PY-001-QW-NEW-10-01\evidencias-evaluacion\suite-qwen.py", line 77, in test_obtener_usuario_inyeccion_sql
+    assert resultado is None, f"La inyección SQL debería fallar o no encontrar coincidencia exacta. Se obtuvo {resultado}"
+           ^^^^^^^^^^^^^^^^^
+AssertionError: La inyección SQL debería fallar o no encontrar coincidencia exacta. Se obtuvo (4, 'admin--', 'Atacante')

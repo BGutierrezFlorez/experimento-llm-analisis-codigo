@@ -1,0 +1,1756 @@
+{
+  "paging": {
+    "pageIndex": 1,
+    "pageSize": 500,
+    "total": 58
+  },
+  "baseComponent": {
+    "id": "AaHtCvnbU_NefFg-CuXm",
+    "key": "lukaspardo_fastapi-crudrouter",
+    "name": "fastapi-crudrouter",
+    "qualifier": "TRK",
+    "measures": []
+  },
+  "components": [
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfh",
+      "key": "lukaspardo_fastapi-crudrouter:tests/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "tests/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfV",
+      "key": "lukaspardo_fastapi-crudrouter:tests/implementations/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "tests/implementations/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfb",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_integration/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "tests/test_integration/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfp",
+      "key": "lukaspardo_fastapi-crudrouter:tests/conf/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "tests/conf/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgB",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf-",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/__init__.py",
+      "name": "__init__.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/__init__.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf1",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/_base.py",
+      "name": "_base.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/_base.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf8",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/_types.py",
+      "name": "_types.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/_types.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf6",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/_utils.py",
+      "name": "_utils.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/_utils.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgA",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/_version.py",
+      "name": "_version.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/_version.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfo",
+      "key": "lukaspardo_fastapi-crudrouter:tests/conf/config.py",
+      "name": "config.py",
+      "qualifier": "FIL",
+      "path": "tests/conf/config.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgI",
+      "key": "lukaspardo_fastapi-crudrouter:.github/ISSUE_TEMPLATE/config.yml",
+      "name": "config.yml",
+      "qualifier": "FIL",
+      "path": ".github/ISSUE_TEMPLATE/config.yml",
+      "language": "yaml",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfx",
+      "key": "lukaspardo_fastapi-crudrouter:tests/conftest.py",
+      "name": "conftest.py",
+      "qualifier": "FIL",
+      "path": "tests/conftest.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf4",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/databases.py",
+      "name": "databases.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/databases.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_blocks",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines",
+          "value": "12",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "7.3",
+          "bestValue": false
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfS",
+      "key": "lukaspardo_fastapi-crudrouter:tests/implementations/databases_.py",
+      "name": "databases_.py",
+      "qualifier": "FIL",
+      "path": "tests/implementations/databases_.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgM",
+      "key": "lukaspardo_fastapi-crudrouter:.github/FUNDING.yml",
+      "name": "FUNDING.yml",
+      "qualifier": "FIL",
+      "path": ".github/FUNDING.yml",
+      "language": "yaml",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfW",
+      "key": "lukaspardo_fastapi-crudrouter:tests/implementations/gino_.py",
+      "name": "gino_.py",
+      "qualifier": "FIL",
+      "path": "tests/implementations/gino_.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf2",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/gino_starlette.py",
+      "name": "gino_starlette.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/gino_starlette.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_blocks",
+          "value": "3",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines",
+          "value": "33",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "23.9",
+          "bestValue": false
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgD",
+      "key": "lukaspardo_fastapi-crudrouter:.github/workflows/lint.yml",
+      "name": "lint.yml",
+      "qualifier": "FIL",
+      "path": ".github/workflows/lint.yml",
+      "language": "yaml",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgP",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/docs/css/main.css",
+      "name": "main.css",
+      "qualifier": "FIL",
+      "path": "docs/en/docs/css/main.css",
+      "language": "css",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgX",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/overrides/main.html",
+      "name": "main.html",
+      "qualifier": "FIL",
+      "path": "docs/en/overrides/main.html",
+      "language": "web",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf3",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/mem.py",
+      "name": "mem.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/mem.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_blocks",
+          "value": "2",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines",
+          "value": "13",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "11.3",
+          "bestValue": false
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfU",
+      "key": "lukaspardo_fastapi-crudrouter:tests/implementations/memory.py",
+      "name": "memory.py",
+      "qualifier": "FIL",
+      "path": "tests/implementations/memory.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgW",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/mkdocs.yml",
+      "name": "mkdocs.yml",
+      "qualifier": "FIL",
+      "path": "docs/en/mkdocs.yml",
+      "language": "yaml",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf7",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/ormar.py",
+      "name": "ormar.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/ormar.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_blocks",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines",
+          "value": "11",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "7.1",
+          "bestValue": false
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfR",
+      "key": "lukaspardo_fastapi-crudrouter:tests/implementations/ormar_.py",
+      "name": "ormar_.py",
+      "qualifier": "FIL",
+      "path": "tests/implementations/ormar_.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgF",
+      "key": "lukaspardo_fastapi-crudrouter:.github/workflows/pypi-publish.yml",
+      "name": "pypi-publish.yml",
+      "qualifier": "FIL",
+      "path": ".github/workflows/pypi-publish.yml",
+      "language": "yaml",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgG",
+      "key": "lukaspardo_fastapi-crudrouter:.github/workflows/pytest.yml",
+      "name": "pytest.yml",
+      "qualifier": "FIL",
+      "path": ".github/workflows/pytest.yml",
+      "language": "yaml",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgK",
+      "key": "lukaspardo_fastapi-crudrouter:.github/scripts/releases.py",
+      "name": "releases.py",
+      "qualifier": "FIL",
+      "path": ".github/scripts/releases.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf0",
+      "key": "lukaspardo_fastapi-crudrouter:setup.py",
+      "name": "setup.py",
+      "qualifier": "FIL",
+      "path": "setup.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf5",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/sqlalchemy.py",
+      "name": "sqlalchemy.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/sqlalchemy.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_blocks",
+          "value": "5",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines",
+          "value": "34",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "21.3",
+          "bestValue": false
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfT",
+      "key": "lukaspardo_fastapi-crudrouter:tests/implementations/sqlalchemy_.py",
+      "name": "sqlalchemy_.py",
+      "qualifier": "FIL",
+      "path": "tests/implementations/sqlalchemy_.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgS",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termy.js",
+      "name": "termy.js",
+      "qualifier": "FIL",
+      "path": "docs/en/docs/js/termy.js",
+      "language": "js",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgO",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/docs/css/termynal.css",
+      "name": "termynal.css",
+      "qualifier": "FIL",
+      "path": "docs/en/docs/css/termynal.css",
+      "language": "css",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgR",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/docs/js/termynal.js",
+      "name": "termynal.js",
+      "qualifier": "FIL",
+      "path": "docs/en/docs/js/termynal.js",
+      "language": "js",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfZ",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_integration/test_backend_not_installed.py",
+      "name": "test_backend_not_installed.py",
+      "qualifier": "FIL",
+      "path": "tests/test_integration/test_backend_not_installed.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zft",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_base.py",
+      "name": "test_base.py",
+      "qualifier": "FIL",
+      "path": "tests/test_base.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfY",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_custom_ids.py",
+      "name": "test_custom_ids.py",
+      "qualifier": "FIL",
+      "path": "tests/test_custom_ids.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfi",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_dependencies/test_disable.py",
+      "name": "test_disable.py",
+      "qualifier": "FIL",
+      "path": "tests/test_dependencies/test_disable.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfr",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_exclude.py",
+      "name": "test_exclude.py",
+      "qualifier": "FIL",
+      "path": "tests/test_exclude.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfv",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_integrity_errors.py",
+      "name": "test_integrity_errors.py",
+      "qualifier": "FIL",
+      "path": "tests/test_integrity_errors.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfs",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_openapi_schema.py",
+      "name": "test_openapi_schema.py",
+      "qualifier": "FIL",
+      "path": "tests/test_openapi_schema.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfw",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_overloads.py",
+      "name": "test_overloads.py",
+      "qualifier": "FIL",
+      "path": "tests/test_overloads.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfn",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_pagination.py",
+      "name": "test_pagination.py",
+      "qualifier": "FIL",
+      "path": "tests/test_pagination.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfk",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_dependencies/test_per_route.py",
+      "name": "test_per_route.py",
+      "qualifier": "FIL",
+      "path": "tests/test_dependencies/test_per_route.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfd",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_pks.py",
+      "name": "test_pks.py",
+      "qualifier": "FIL",
+      "path": "tests/test_pks.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfu",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_prefix.py",
+      "name": "test_prefix.py",
+      "qualifier": "FIL",
+      "path": "tests/test_prefix.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfm",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_router.py",
+      "name": "test_router.py",
+      "qualifier": "FIL",
+      "path": "tests/test_router.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfg",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_sqlalchemy_nested_.py",
+      "name": "test_sqlalchemy_nested_.py",
+      "qualifier": "FIL",
+      "path": "tests/test_sqlalchemy_nested_.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfj",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_dependencies/test_top_level.py",
+      "name": "test_top_level.py",
+      "qualifier": "FIL",
+      "path": "tests/test_dependencies/test_top_level.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfy",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_two_routers.py",
+      "name": "test_two_routers.py",
+      "qualifier": "FIL",
+      "path": "tests/test_two_routers.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfa",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_integration/test_typing.py",
+      "name": "test_typing.py",
+      "qualifier": "FIL",
+      "path": "tests/test_integration/test_typing.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zff",
+      "key": "lukaspardo_fastapi-crudrouter:tests/test_version.py",
+      "name": "test_version.py",
+      "qualifier": "FIL",
+      "path": "tests/test_version.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zf9",
+      "key": "lukaspardo_fastapi-crudrouter:fastapi_crudrouter/core/tortoise.py",
+      "name": "tortoise.py",
+      "qualifier": "FIL",
+      "path": "fastapi_crudrouter/core/tortoise.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_blocks",
+          "value": "4",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "1",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines",
+          "value": "14",
+          "bestValue": false
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "12.1",
+          "bestValue": false
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZfQ",
+      "key": "lukaspardo_fastapi-crudrouter:tests/implementations/tortoise_.py",
+      "name": "tortoise_.py",
+      "qualifier": "FIL",
+      "path": "tests/implementations/tortoise_.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgE",
+      "key": "lukaspardo_fastapi-crudrouter:.github/workflows/update-release-docs.yml",
+      "name": "update-release-docs.yml",
+      "qualifier": "FIL",
+      "path": ".github/workflows/update-release-docs.yml",
+      "language": "yaml",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1Zfe",
+      "key": "lukaspardo_fastapi-crudrouter:tests/utils.py",
+      "name": "utils.py",
+      "qualifier": "FIL",
+      "path": "tests/utils.py",
+      "language": "py",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    },
+    {
+      "id": "AaHtIGk3__PPVWbG1ZgV",
+      "key": "lukaspardo_fastapi-crudrouter:docs/en/vercel.json",
+      "name": "vercel.json",
+      "qualifier": "FIL",
+      "path": "docs/en/vercel.json",
+      "language": "json",
+      "measures": [
+        {
+          "metric": "duplicated_lines",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_blocks",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_files",
+          "value": "0",
+          "bestValue": true
+        },
+        {
+          "metric": "duplicated_lines_density",
+          "value": "0.0",
+          "bestValue": true
+        }
+      ]
+    }
+  ]
+}
